@@ -1,0 +1,181 @@
+\section{Reproduction and Recorded Execution}\label{app:reproduction}
+\paragraph{Development, code sharing, and execution provenance.}
+All three members collaborated in Kaggle. One member pushed the shared notebook to the \href{https://github.com/sara84ez/CNN-JAX-COMP-6701}{GitHub repository}, whose \href{https://github.com/sara84ez/CNN-JAX-COMP-6701/blob/main/cnn-jax.ipynb}{notebook} links to \href{https://www.kaggle.com/code/saraezati/cnn-jax?scriptVersionId=380101859}{Kaggle version 380101859}. The verified GitHub commit is
+\begin{center}
+\texttt{e3d9e3642a677ce1fdbe2ba7e72b7e0d5d0adad0}.
+\end{center}
+The supplied copy selects \texttt{MODE = "full"} using the existing configuration, retaining the numerical model, data, training, checkpoint, and perturbation routines. Kaggle development and the final CPU execution are separate workflow stages.
+
+The \href{https://www.kaggle.com/code/saraezati/cnn-jax?scriptVersionId=360938570}{pilot, version 360938570}, ran on 21 October 2026; its indices and data manifests identify prior test exposure. All reported results come from this completed full-data run:
+\begin{center}
+\texttt{full\_37ddbf694e\_20261219T064553867690Z}.
+\end{center}
+This completes the full-data, three-seed stage proposed in the progress report. Configuration \texttt{37ddbf694e} is documented by the executed notebook, Python export, log, and fixed protocol. Under \path{evidence/full_run/}, 36 histories, selected checkpoints, result CSVs, data hashes, and split/evaluation indices identify the experiment.
+
+\paragraph{Configuration and randomness.}
+The 55,000/5,000/10,000 split, 5,000-image probe, 2,000-image robustness subset, 15 epochs, three training seeds, and Adam settings are specified in Section~\ref{sec:methods} and \path{evidence/full_run/config.json}. Validation, training-subset, test-order, and probe seeds are 2026, 2027, 2028, and 2029. Batch-order seed is $100000+1000s+t$ for training seed $s$ and epoch $t$. Robustness uses subset seed 3107 and noise seeds 3207/3208/3209. Models and training seeds share evaluation images and noise; masks exclude padded entries.
+
+\paragraph{Environment and compute.}
+\input{generated/full_runtime.tex}
+Training-loop timers include compilation, training, probe/validation evaluation, and checkpoint/history operations. Compiled functions are reused across seeds and datasets, so timings do not compare independent compilation costs. Peak memory and complete project-wide compute were not measured. The full run used no GPU.
+
+\paragraph{Reproduce training or inspect saved evidence.}
+With the recorded dependencies installed, run the export, which defaults to \texttt{full}, from the bundle root:
+\begin{verbatim}
+MPLBACKEND=Agg python execution/CNN_JAX_Full.py
+\end{verbatim}
+Alternatively, execute the notebook cells in order. Official IDX downloads are MD5-verified; \texttt{LOCAL\_DATA\_DIRS} accepts local files. Manifests supply SHA-256 hashes. New runs get timestamped output directories; numerical identity across environments is not guaranteed.
+
+To rebuild tables, figures, and the report from saved evidence, without training:
+\begin{verbatim}
+python build_full_assets.py --run-dir evidence/full_run
+python make_full_feature_maps.py
+python build_confirmation_assets.py
+latexmk -pdf -jobname=COMP6701_Final_Report main.tex
+\end{verbatim}
+The README provides confirmation-evaluation and independent archive-verification commands.
+
+\clearpage
+\section{All Selected Checkpoints}\label{app:allresults}
+Each row reports the checkpoint with minimum validation cross-entropy within its own 15-epoch run. Probe, validation, and test accuracies are percentages; cross-entropy (CE) is the mean per real example. The probe contains 5,000 training images, validation has 5,000 disjoint images, and testing has 10,000 images. The changing-parameter online loss is distinct from the fixed-checkpoint probe loss.
+
+\begin{table}[!ht]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{MNIST: every selected checkpoint and recorded training-loop time.}
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+Model & Seed & Epoch & Probe acc. & Val. acc. & Test acc. & Val. CE & Test CE & Time (s)\\
+\midrule
+\FullMNISTCheckpointRows
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!ht]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Fashion-MNIST: every selected checkpoint and recorded training-loop time.}
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+Model & Seed & Epoch & Probe acc. & Val. acc. & Test acc. & Val. CE & Test CE & Time (s)\\
+\midrule
+\FullFashionCheckpointRows
+\bottomrule
+\end{tabular}
+\end{table}
+
+\clearpage
+\section{Robustness and Paired Comparisons}\label{app:robustness}
+Robustness measures $100(a_{\mathrm{clean,subset}}-a_{\mathrm{perturbed,subset}})$ percentage points on the same 2,000 images. Directions are averaged within each training seed, followed by the mean and sample SD across seeds. Noise uses one fixed draw per dataset/severity, shared across all models and training seeds. The 432 saved evaluations comprise 36 clean references, 288 translations, and 108 noisy evaluations. These are matched conditions, not 432 independent trained models.
+
+\begin{table}[!ht]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\caption{Accuracy drops in percentage points, mean $\pm$ sample SD over three training seeds. Negative values denote an observed accuracy increase.}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Model & Shift 1 & Shift 2 & $\sigma=.05$ & $\sigma=.10$ & $\sigma=.20$\\
+\midrule
+\multicolumn{6}{@{}l}{\textit{MNIST}}\\
+\FullMNISTAllRobustnessRows
+\midrule
+\multicolumn{6}{@{}l}{\textit{Fashion-MNIST}}\\
+\FullFashionAllRobustnessRows
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!ht]
+\centering
+\caption{Clean accuracy (\%) on the robustness subset. These values, rather than Table~\ref{tab:accuracy}, define the perturbation baselines.}
+\begin{tabularx}{\linewidth}{@{}Xrr@{}}
+\toprule
+Model & MNIST & Fashion-MNIST\\
+\midrule
+\FullRobustnessSubsetAccuracyRows
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[!ht]
+\centering
+\small
+\caption{Prespecified paired differences in full-test accuracy, in percentage points. Each seed contributes the first model minus the second; summaries are mean $\pm$ sample SD.}
+\begin{tabularx}{\linewidth}{@{}lXr@{}}
+\toprule
+Dataset & Comparison & Difference\\
+\midrule
+\FullPairedComparisonRows
+\bottomrule
+\end{tabularx}
+\end{table}
+The same three seeds are paired across architectures. Neither these SDs nor small differences establish statistical significance or generalization to different data splits.
+
+\clearpage
+\section{Confirmation Excluding the Pilot Test Examples}\label{app:confirmation}
+The original pilot evaluated 500 examples from each official 10,000-image test set. The full-test scores in the main report include these previously inspected examples. After fixing the full configuration, we separately scored the 9,500 official test examples outside the pilot subset. No model was retrained, tuned, or selected using this additional evaluation.
+
+The saved full-test arrays are permuted. We therefore excluded examples by their \emph{official dataset IDs}, not by array positions:
+\[
+I_{\mathrm{confirmation}}
+= I_{\mathrm{official\ test}}\setminus I_{\mathrm{pilot\ test}},
+\qquad |I_{\mathrm{confirmation}}|=9500.
+\]
+The evaluator verifies the dataset hashes, zero overlap with the pilot's 500 IDs, all 36 completed runs, and validation-only checkpoint selection. Checkpoint hashes are checked before and after evaluation. Its protocol, per-seed metrics, paired comparisons, and included/excluded IDs are saved with the evidence.
+
+\begin{table}[!ht]
+\centering
+\caption{Accuracy (\%) on the 9,500 examples outside each pilot subset; mean $\pm$ sample SD across three training seeds.}
+\label{tab:confirmation}
+\begin{tabularx}{\linewidth}{@{}Xrr@{}}
+\toprule
+Model & MNIST & Fashion-MNIST\\
+\midrule
+\FullConfirmationRows
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\input{generated/full_confirmation_discussion.tex}
+
+The confirmation subset is drawn from the same public benchmarks and the same fixed official test split. It addresses overlap with the recorded pilot; it does not supply an independently collected dataset, a new training split, or a confidence interval over future applications.
+
+\clearpage
+\section{Complete Learning Curves}\label{app:curves}
+Recorded histories show all six models; panels name the metrics and line styles distinguish models. Lines and bands are three-seed means and sample SD on the fixed 5,000-image probe or validation set. Every run continues through epoch 15.
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\linewidth]{figures/full_mnist_all_curves.pdf}
+\caption{MNIST: training-probe and validation loss and accuracy for all architectures.}
+\vspace{4pt}
+\includegraphics[width=\linewidth]{figures/full_fashion_mnist_all_curves.pdf}
+\caption{Fashion-MNIST: the same four metrics and shared training protocol.}
+\end{figure}
+
+\clearpage
+\section{Filters and Feature Maps}\label{app:visualizations}
+\paragraph{Selection and scaling.}
+Notebook cell 28 uses the \texttt{cnn\_max} model with training seed 0 and its validation-selected checkpoint. Three validation examples are selected with NumPy seed 3162, without conditioning on prediction correctness; the saved positions are $[\FullVisualIndices]$. The main figure and the complete activation panels below display the first selected position, \FullVisualIndex. The compact figure uses fixed channels 3 for the first convolution/pool and 2 for the second convolution/pool, chosen before inspecting the full-run panels; these are illustrative channels, not a representative sample.
+
+Initial and trained first-layer filters share one symmetric color limit within each dataset, set by the largest absolute weight across both filter sets. Feature maps have lower limit zero and a common upper limit across all channels of one image/layer. Scales may differ across layers and images. Thus brightness cannot establish cross-layer magnitude differences, and appearance alone does not establish named semantic detectors or a causal explanation of robustness.
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\linewidth]{figures/mnist_full_filters.pdf}\\[3pt]
+\includegraphics[width=\linewidth]{figures/fashion_mnist_full_filters.pdf}
+\caption{Six initial and selected-checkpoint first-layer filters for MNIST (top) and Fashion-MNIST (bottom). Panels use unchanged crops from the saved full-run figures, preserving their original shared scales.}
+\end{figure}
+
+\clearpage
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\linewidth]{figures/mnist_full_feature_maps.pdf}\\[4pt]
+\includegraphics[width=\linewidth]{figures/fashion_mnist_full_feature_maps.pdf}
+\caption{Full-run feature maps at validation position \FullVisualIndex: MNIST above, Fashion-MNIST below. The input is repeated at left; channels 0--5 are shown for each stage. The last two stages have sixteen channels, so these panels show a subset. Panels use unchanged image crops with larger labels; original figures, including true and predicted labels, remain in the evidence archive.}
+\end{figure}
+\clearpage

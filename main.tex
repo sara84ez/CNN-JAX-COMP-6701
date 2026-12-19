@@ -1,0 +1,158 @@
+\documentclass{article}
+\PassOptionsToPackage{numbers,sort&compress}{natbib}
+\usepackage[final]{neurips_2025}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx,booktabs,tabularx}
+\usepackage{microtype,xcolor}
+\usepackage{needspace}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\usepackage{url}
+\input{generated/full_metrics.tex}
+\input{generated/full_visualization.tex}
+\input{generated/full_confirmation_macros.tex}
+\hypersetup{
+  pdftitle={Convolution and Pooling in Small Image Classifiers: Final Report},
+  pdfauthor={Laxmipathiraj Venkatasalapathi; Khadijeh Ezzati; Jaskaran Singh},
+  pdfsubject={COMP 6701 final project: a full-data, three-seed JAX comparison}
+}
+\title{Convolution and Pooling\\in Small Image Classifiers}
+\author{
+  \textbf{Laxmipathiraj Venkatasalapathi (40325509)}\\
+  \textbf{Khadijeh Ezzati (40295160)} \quad \textbf{Jaskaran Singh (40351380)}\\
+  Concordia University -- COMP 6701 GG -- 19 December 2026
+}
+\begin{document}
+\maketitle
+\begin{abstract}
+We compare six JAX classifiers on MNIST and Fashion-MNIST using 55,000 training images per dataset, 15 epochs, and three training seeds. The main LeNet-style CNN achieves \FullCNNMaxMNISTWithSD\% and \FullCNNMaxFashionWithSD\% test accuracy, respectively, compared with \FullMLPMNISTWithSD\% and \FullMLPFashionWithSD\% for a similarly sized MLP (mean $\pm$ sample standard deviation). Validation-selected checkpoints, translation and noise tests, and feature visualizations evaluate how architectural choices affect clean accuracy and robustness.
+\end{abstract}
+
+\section{Introduction}\label{sec:introduction}
+We ask how local weight sharing and downsampling affect clean accuracy and robustness under comparable parameter and training budgets. An MLP and five CNN variants compare pooling and global average pooling (GAP) on digits and clothing.
+
+\paragraph{Main Contributions.}
+We provide direct JAX implementations with seven correctness-check groups; 36 full-data training runs and 432 matched clean/perturbed evaluations; and reproducible three-seed summaries, learning curves, representations, and confirmation scores excluding pilot test examples.
+
+\input{related_work}
+
+\clearpage
+\section{Methodology}\label{sec:methods}
+\subsection{Models and controlled comparisons}
+The main CNN uses two valid $5\times5$ convolutions with 6 and 16 channels, each followed by ReLU and $2\times2$ max pooling with stride 2. Spatial sizes follow $28\to24\to12\to8\to4$; flattening gives 256 inputs to a 120--84--10 dense head, with ReLU in its hidden layers.
+
+Unlike original LeNet-5~\cite{lecun}, we use unpadded $28\times28$ rather than $32\times32$ inputs, ReLU instead of scaled tanh, parameter-free max pooling instead of trainable subsampling, and full channel connectivity in the second convolution instead of partial C3 connections. A 120-unit dense layer consumes $4\times4\times16$ features in place of C5; it is equivalent to a full-spatial $4\times4$ convolution, while original C5 spans $5\times5$ maps. Ten linear logits trained with softmax cross-entropy replace the original Euclidean RBF output units.
+
+\begin{table}[!ht]
+\caption{Architectures. GAP replaces flattening; the 120--84--10 dense head remains.}
+\label{tab:models}
+\centering
+\begin{tabularx}{\linewidth}{@{}lXr@{}}
+\toprule
+Model & Architecture or change & Parameters\\
+\midrule
+MLP & Flatten input; 56-unit ReLU hidden layer; 10 logits & 44,530\\
+CNN max & Main CNN with two max-pooling stages & 44,426\\
+CNN average & Replace both max pools with average pools & 44,426\\
+CNN subsample & Keep one location per $2\times2$ window & 44,426\\
+CNN max GAP & Max pooling, then GAP instead of flattening & 15,626\\
+CNN no pool GAP & Remove intermediate pooling; retain GAP & 15,626\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The main CNN and MLP differ in parameter count by 0.23\%, but also in depth and connectivity. The three non-GAP CNNs match widths and parameter counts. Removing pooling in the matched GAP pair changes the final grid from $4\times4$ to $20\times20$, receptive fields, and computation; these are controlled comparisons with remaining confounders.
+
+\subsection{Data, optimization, and checkpoint selection}
+Pixels are float32 in $[0,1]$. Each dataset uses 55,000 training and 5,000 validation images from disjoint, stratified portions of the official training split, plus all 10,000 official test images. All models share the splits and, within each seed, the epoch order. Each model is initialized afresh for seeds $s\in\{0,1,2\}$; no pilot checkpoint is reused.
+
+Layers, loss, and Adam are implemented directly with JAX primitives, autodifferentiation, and JIT~\cite{jax}. We use He-style Gaussian initialization, batch size 128, learning rate $10^{-3}$, and Adam $(\beta_1,\beta_2,\epsilon)=(0.9,0.999,10^{-8})$. Masks exclude padded batch entries. Each run trains for 15 epochs without hyperparameter search or early stopping:
+\begin{equation}
+\mathcal L_D(\theta)=-|D|^{-1}\!\sum_{(x,y)\in D}\log p_\theta(y\mid x),
+\qquad
+t^*_{m,s}=\arg\min_{t\in\{1,\ldots,15\}}\mathcal L_{\mathrm{val}}(\theta_{m,s,t}).
+\label{eq:selection}
+\end{equation}
+Only validation loss selects checkpoints. Test data enter neither optimization nor checkpoint selection. Since the pilot exposed 500 test examples, we additionally evaluate the other 9,500 with the protocol fixed (Appendix~\ref{app:confirmation}).
+
+\subsection{Evaluation and correctness}
+We report accuracy, cross-entropy, parameter counts, and mean $\pm$ sample SD across three training seeds. A fixed 5,000-image training probe supplies learning curves. Robustness uses the same 2,000 test images per model: zero-filled axial shifts of $\pm1,\pm2$ pixels and Gaussian noise $\sigma\in\{0.05,0.10,0.20\}$, with resulting pixels clipped to $[0,1]$. Drops use this subset's own clean accuracy; four directions are averaged within each seed before seed aggregation.
+
+Seven passed check groups cover NumPy-reference convolution, pooling/subsampling, cross-entropy/masks, finite-difference gradients, Adam, interior translation equivariance, and model shapes/finite gradients. These validate implementation components, without guaranteeing generalization.
+
+\clearpage
+\section{Experimental Results}\label{sec:results}
+The \href{https://github.com/sara84ez/CNN-JAX-COMP-6701/blob/main/cnn-jax.ipynb}{GitHub notebook} and \href{https://www.kaggle.com/code/saraezati/cnn-jax?scriptVersionId=380101859}{Kaggle project notebook} provide the development code. The results below come from the completed \texttt{FULL} execution on 19 December 2026 with JAX 0.11.1 on CPU. All 36 runs used the fixed protocol above; Appendix~\ref{app:reproduction} identifies the exact code, environment, and outputs.
+
+\begin{table}[!ht]
+\caption{Clean test accuracy (\%) on 10,000 images per dataset; mean $\pm$ sample SD across three training seeds.}
+\label{tab:accuracy}
+\centering
+\begin{tabularx}{\linewidth}{@{}Xrr@{}}
+\toprule
+Model & MNIST & Fashion-MNIST\\
+\midrule
+\FullCleanAccuracyRows
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\input{generated/full_clean_discussion.tex}
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\linewidth]{figures/full_learning_curves.pdf}
+\caption{Training-probe (dashed) and validation (solid) cross-entropy on fixed 5,000-image sets. Lines are three-seed means; shading is sample SD.}
+\label{fig:curves}
+\end{figure}
+
+\input{generated/full_learning_discussion.tex}
+
+\subsection{Robustness}
+\begin{table}[!ht]
+\caption{Accuracy drops in percentage points on the same 2,000-image subset; mean $\pm$ sample SD across seeds. Shifts average four directions per seed.}
+\label{tab:robustness}
+\centering
+\begin{tabular}{@{}llrr@{}}
+\toprule
+Dataset & Model & Two-pixel shift & Noise, $\sigma=0.20$\\
+\midrule
+\FullRobustnessRows
+\bottomrule
+\end{tabular}
+\end{table}
+
+\input{generated/full_robustness_discussion.tex}
+
+\clearpage
+\subsection{Learned representations}
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\linewidth]{figures/full_feature_stages.pdf}
+\caption{Selected CNN max activations for validation index \FullVisualIndex, using seed 0's validation-selected checkpoint. Fixed channels illustrate successive spatial reductions. Scaling is shared within each image/layer, not across layers; Appendix~\ref{app:visualizations} provides the complete panels.}
+\label{fig:features}
+\end{figure}
+
+\input{generated/full_feature_discussion.tex}
+
+\section{Concluding Remarks}\label{sec:conclusion}
+\input{generated/full_conclusion.tex}
+
+\paragraph{Limitations and Future Work.}
+Three seeds quantify limited initialization/order variability; their SD is neither a confidence interval nor a significance test. Parameter matching does not match depth, receptive fields, computation, or optimization difficulty. The fixed 15-epoch schedule does not prove convergence, and the GAP variants have smaller parameter budgets than the flattened models. The standard test set includes the pilot's 500 examples; separate 9,500-image scores address that exposure without creating a new benchmark. Two perturbation families and selected feature maps cover only a narrow range of behavior. Future work includes more seeds, validation-based tuning, anti-aliased downsampling~\cite{zhang}, and broader corruption testing. Recorded training-loop times include compilation and validation and do not establish an efficiency advantage.
+
+\paragraph{Team Contributions and Code Sharing.}
+All three members collaborated on the notebook in Kaggle. Laxmipathiraj Venkatasalapathi handled data preparation and the training pipeline; Khadijeh Ezzati handled model implementation and correctness checks; Jaskaran Singh handled evaluation, visualizations, results analysis, and presenting that section. Literature review, integration, and report review were shared. One member pushed the final shared project notebook to GitHub, where a link back to Kaggle is included. The shared development workflow and the final execution environment are documented separately in Appendix~\ref{app:reproduction}.
+
+\paragraph{Broader Impacts and Intended Use.}
+This educational project supports reproducible evaluation of architectural choices. Results on public image benchmarks should not be treated as proof of reliability in another application; deployment performance and safety were not evaluated.
+
+\clearpage
+\bibliographystyle{plainnat}
+\bibliography{bib}
+\clearpage
+\appendix
+\input{final_appendix}
+\input{checklist}
+\end{document}

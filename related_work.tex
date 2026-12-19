@@ -1,0 +1,10 @@
+\section{Literature Review}\label{sec:literature}
+LeCun et al.~\cite{lecun} demonstrated local connectivity and shared filters for document recognition, motivating our LeNet-style model, adapted with ReLU and max pooling. Fashion-MNIST~\cite{fashion} provides clothing images with MNIST's dimensions and split sizes, supporting a shared implementation.
+
+Springenberg et al.~\cite{allconv} replaced pooling with learned strided convolutions; our fixed subsampling is a different control. Lin et al.~\cite{nin} used GAP to replace fully connected classification layers in Network in Network. Our GAP variants retain a dense head and do not reproduce that architecture.
+
+Azulay and Weiss~\cite{azulay} demonstrated sensitivity to small transformations despite convolution and augmentation. Zhang~\cite{zhang} studied anti-aliased downsampling to improve shift behavior. These studies motivate explicit translation tests; anti-aliasing is outside our implemented models.
+
+Hendrycks and Dietterich~\cite{hendrycks} introduced ImageNet-C and ImageNet-P for corruption and perturbation testing; Mu and Gilmer~\cite{mnistc} introduced MNIST-C. Our zero-filled shifts and Gaussian noise give a narrower evaluation, without reproducing these complete benchmarks.
+
+He et al.~\cite{he} derived initialization for rectifiers, while Kingma and Ba~\cite{adam} introduced adaptive updates with moment bias correction. We use both in the training pipeline.

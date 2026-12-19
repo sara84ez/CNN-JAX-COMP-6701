@@ -1,0 +1,19 @@
+{
+  "created_utc": "2026-12-19T07:32:36.902026+00:00",
+  "full_run_id": "full_37ddbf694e_20261219T064553867690Z",
+  "full_configuration_id": "37ddbf694e",
+  "executed_notebook": "execution/CNN_JAX_Full_Executed.ipynb",
+  "numerical_source": "execution/CNN_JAX_Full.py",
+  "numerical_evidence": "evidence/full_run",
+  "pilot_metadata": "evidence/pilot_run",
+  "documentation_audit": "execution/notebook_finalization.json",
+  "notebook_before_documentation": "execution/notebook_before_finalization/CNN_JAX_Full_Executed.before_documentation_3510f845e668.ipynb",
+  "code_cells_and_outputs_preserved": true,
+  "original_execution_paths": "Absolute paths in logs and protocols record the execution workspace; archived files are mapped above.",
+  "omitted_generated_auxiliary_files": {
+    "contributions_to_complete.csv": "Blank worksheet superseded by TEAM_CONTRIBUTIONS.csv.",
+    "REPRODUCE.txt": "Generic notebook-generated instructions superseded by README.txt."
+  },
+  "data_files": "Official dataset bytes are obtained through the source's verified download routine; hashes and exact split indices are included.",
+  "public_repository_modified_by_this_execution": false
+}
