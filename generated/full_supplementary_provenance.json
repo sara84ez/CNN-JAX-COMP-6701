@@ -1,0 +1,1274 @@
+{
+  "schema_version": 1,
+  "generator": "build_confirmation_assets.py",
+  "generator_sha256": "667a756c8cb9793c7e713a1f29112f0e5fd71a58e89e58546dbdbaf34ebcd2e9",
+  "configuration_id": "37ddbf694e",
+  "run_started_utc": "20261219T064553867690Z",
+  "notebook_execution_provenance": {
+    "completed_utc": "2026-12-19T07:25:15.682624+00:00",
+    "mode": "full",
+    "runner": "sequential Python execution of the notebook code cells",
+    "source_sha256": "03ad4e2e77529b7f967a28aeb6879d5373f080786a961ad059231d45d57ccb2e",
+    "started_utc": "2026-12-19T06:45:51.121394+00:00",
+    "status": "completed"
+  },
+  "notebook_identity": {
+    "mode": "documented metadata/Markdown finalization; complete code-cell objects preserved",
+    "provided_notebook_sha256": "dbb13c373c3b5a5c82f9954b303c15b0e04958c50737d5d52cecad5ae7a0b99b",
+    "confirmation_time_notebook_sha256": "3510f845e6689122fb7574e0cc7fa34cf75f89fafe0ebfa5f84b1d4bda71e963",
+    "code_cell_records_sha256": "0f320c8cbcc66641020e4b119fb2a3f903885b1c458300de57c010f2b99f659e",
+    "code_hash_serialization": "Entire code-cell objects with one-based cell numbers; json.dumps(sort_keys=True, ensure_ascii=False, separators=(',', ':'), allow_nan=False), UTF-8.",
+    "documentation_updated_after_execution": {
+      "updated_utc": "2026-12-19T07:25:41.446724+00:00",
+      "scope": "notebook-level metadata and existing Markdown cells only",
+      "modified_markdown_cells_1_based": [
+        29,
+        31,
+        33
+      ],
+      "code_executed": false,
+      "notebook_sha256_before": "3510f845e6689122fb7574e0cc7fa34cf75f89fafe0ebfa5f84b1d4bda71e963",
+      "code_cells_sha256_before": "0f320c8cbcc66641020e4b119fb2a3f903885b1c458300de57c010f2b99f659e",
+      "code_cells_sha256_after": "0f320c8cbcc66641020e4b119fb2a3f903885b1c458300de57c010f2b99f659e",
+      "environment_sha256": "a4639fe46dd0ce989c96d1c1e0e04176c563a28c47ece2fde056900c26cd1203",
+      "confirmation_protocol_sha256": "4f46b0d4d9e2f48935f7f3d75e655a86559c577f57ce949752e2bd037ba2aa3a",
+      "finalization_script_sha256": "7bd58d81969715e35bb10e1a96b91a084b9b47714ff250424bff137e6e07d616"
+    }
+  },
+  "sources": {
+    "config": {
+      "path": "evidence/full_run/config.json",
+      "sha256": "b4d9a37b3ec9f29e0fb3870bff33d1f465e2c17a45e7cf0d8f5c8a40a820cafd",
+      "size_bytes": 497
+    },
+    "environment": {
+      "path": "evidence/full_run/environment.json",
+      "sha256": "a4639fe46dd0ce989c96d1c1e0e04176c563a28c47ece2fde056900c26cd1203",
+      "size_bytes": 367
+    },
+    "confirmation_protocol": {
+      "path": "evidence/full_run/confirmation_protocol.json",
+      "sha256": "4f46b0d4d9e2f48935f7f3d75e655a86559c577f57ce949752e2bd037ba2aa3a",
+      "size_bytes": 29080
+    },
+    "executed_notebook": {
+      "path": "execution/CNN_JAX_Full_Executed.ipynb",
+      "sha256": "dbb13c373c3b5a5c82f9954b303c15b0e04958c50737d5d52cecad5ae7a0b99b",
+      "size_bytes": 1580279
+    },
+    "training_results": {
+      "path": "evidence/full_run/results_per_seed.csv",
+      "sha256": "92262583abca58a9f34060a536540643e55514a688ccb2c0a796cff55105ff50",
+      "size_bytes": 3829
+    },
+    "confirmation_per_seed": {
+      "path": "evidence/full_run/confirmation_per_seed.csv",
+      "sha256": "37d6341c63731bd14d707b97d91fc3af9301e321b226e45a2fb66f4063f889bd",
+      "size_bytes": 5487
+    },
+    "confirmation_summary": {
+      "path": "evidence/full_run/confirmation_summary.csv",
+      "sha256": "a69a7e1cd9cffb85109302a6edab857a784e1197dadd452e76359eb27d9d0a91",
+      "size_bytes": 1534
+    }
+  },
+  "validation_checks": [
+    {
+      "name": "completed FULL configuration",
+      "passed": true
+    },
+    {
+      "name": "configuration identity across evidence",
+      "passed": true
+    },
+    {
+      "name": "completed notebook execution",
+      "passed": true
+    },
+    {
+      "name": "completed confirmation evaluation",
+      "passed": true
+    },
+    {
+      "name": "confirmation and notebook share the executed numerical source",
+      "passed": true
+    },
+    {
+      "name": "documented notebook finalization preserves confirmation-time code and outputs",
+      "passed": true
+    },
+    {
+      "name": "recorded numerical and plotting versions",
+      "passed": true
+    },
+    {
+      "name": "confirmation JAX versions and backend match training",
+      "passed": true
+    },
+    {
+      "name": "mnist: recorded confirmation sample plan",
+      "passed": true
+    },
+    {
+      "name": "fashion_mnist: recorded confirmation sample plan",
+      "passed": true
+    },
+    {
+      "name": "training_results: CSV columns",
+      "passed": true
+    },
+    {
+      "name": "training_results: complete nonempty CSV rows",
+      "passed": true
+    },
+    {
+      "name": "36 unique training rows",
+      "passed": true
+    },
+    {
+      "name": "confirmation_per_seed: CSV columns",
+      "passed": true
+    },
+    {
+      "name": "confirmation_per_seed: complete nonempty CSV rows",
+      "passed": true
+    },
+    {
+      "name": "36 unique confirmation rows",
+      "passed": true
+    },
+    {
+      "name": "confirmation_summary: CSV columns",
+      "passed": true
+    },
+    {
+      "name": "confirmation_summary: complete nonempty CSV rows",
+      "passed": true
+    },
+    {
+      "name": "12 unique confirmation summaries",
+      "passed": true
+    },
+    {
+      "name": "confirmation_per_seed.csv: hash matches completed confirmation protocol",
+      "passed": true
+    },
+    {
+      "name": "confirmation_summary.csv: hash matches completed confirmation protocol",
+      "passed": true
+    },
+    {
+      "name": "mnist/mlp/0: sample sizes, checkpoint selection, and metrics",
+      "passed": true
+    },
+    {
+      "name": "mnist/mlp/1: sample sizes, checkpoint selection, and metrics",
+      "passed": true
+    },
+    {
+      "name": "mnist/mlp/2: sample sizes, checkpoint selection, and metrics",
+      "passed": true
+    },
+    {
+      "name": "mnist/cnn_max/0: sample sizes, checkpoint selection, and metrics",
+      "passed": true
+    },
+    {
+      "name": "mnist/cnn_max/1: sample sizes, checkpoint selection, and metrics",
+      "passed": true
+    },
+    {
+      "name": "mnist/cnn_max/2: sample sizes, checkpoint selection, and metrics",
+      "passed": true
+    },
+    {
+      "name": "mnist/cnn_avg/0: sample sizes, checkpoint selection, and metrics",
+      "passed": true
+    },
+    {
+      "name": "mnist/cnn_avg/1: sample sizes, checkpoint selection, and metrics",
+      "passed": true
+    },
+    {
+      "name": "mnist/cnn_avg/2: sample sizes, checkpoint selection, and metrics",
+      "passed": true
+    },
+    {
+      "name": "mnist/cnn_subsample/0: sample sizes, checkpoint selection, and metrics",
+      "passed": true
+    },
+    {
+      "name": "mnist/cnn_subsample/1: sample sizes, checkpoint selection, and metrics",
+      "passed": true
+    },
+    {
+      "name": "mnist/cnn_subsample/2: sample sizes, checkpoint selection, and metrics",
+      "passed": true
+    },
+    {
+      "name": "mnist/cnn_max_gap/0: sample sizes, checkpoint selection, and metrics",
+      "passed": true
+    },
+    {
+      "name": "mnist/cnn_max_gap/1: sample sizes, checkpoint selection, and metrics",
+      "passed": true
+    },
+    {
+      "name": "mnist/cnn_max_gap/2: sample sizes, checkpoint selection, and metrics",
+      "passed": true
+    },
+    {
+      "name": "mnist/cnn_no_pool_gap/0: sample sizes, checkpoint selection, and metrics",
+      "passed": true
+    },
+    {
+      "name": "mnist/cnn_no_pool_gap/1: sample sizes, checkpoint selection, and metrics",
+      "passed": true
+    },
+    {
+      "name": "mnist/cnn_no_pool_gap/2: sample sizes, checkpoint selection, and metrics",
+      "passed": true
+    },
+    {
+      "name": "fashion_mnist/mlp/0: sample sizes, checkpoint selection, and metrics",
+      "passed": true
+    },
+    {
+      "name": "fashion_mnist/mlp/1: sample sizes, checkpoint selection, and metrics",
+      "passed": true
+    },
+    {
+      "name": "fashion_mnist/mlp/2: sample sizes, checkpoint selection, and metrics",
+      "passed": true
+    },
+    {
+      "name": "fashion_mnist/cnn_max/0: sample sizes, checkpoint selection, and metrics",
+      "passed": true
+    },
+    {
+      "name": "fashion_mnist/cnn_max/1: sample sizes, checkpoint selection, and metrics",
+      "passed": true
+    },
+    {
+      "name": "fashion_mnist/cnn_max/2: sample sizes, checkpoint selection, and metrics",
+      "passed": true
+    },
+    {
+      "name": "fashion_mnist/cnn_avg/0: sample sizes, checkpoint selection, and metrics",
+      "passed": true
+    },
+    {
+      "name": "fashion_mnist/cnn_avg/1: sample sizes, checkpoint selection, and metrics",
+      "passed": true
+    },
+    {
+      "name": "fashion_mnist/cnn_avg/2: sample sizes, checkpoint selection, and metrics",
+      "passed": true
+    },
+    {
+      "name": "fashion_mnist/cnn_subsample/0: sample sizes, checkpoint selection, and metrics",
+      "passed": true
+    },
+    {
+      "name": "fashion_mnist/cnn_subsample/1: sample sizes, checkpoint selection, and metrics",
+      "passed": true
+    },
+    {
+      "name": "fashion_mnist/cnn_subsample/2: sample sizes, checkpoint selection, and metrics",
+      "passed": true
+    },
+    {
+      "name": "fashion_mnist/cnn_max_gap/0: sample sizes, checkpoint selection, and metrics",
+      "passed": true
+    },
+    {
+      "name": "fashion_mnist/cnn_max_gap/1: sample sizes, checkpoint selection, and metrics",
+      "passed": true
+    },
+    {
+      "name": "fashion_mnist/cnn_max_gap/2: sample sizes, checkpoint selection, and metrics",
+      "passed": true
+    },
+    {
+      "name": "fashion_mnist/cnn_no_pool_gap/0: sample sizes, checkpoint selection, and metrics",
+      "passed": true
+    },
+    {
+      "name": "fashion_mnist/cnn_no_pool_gap/1: sample sizes, checkpoint selection, and metrics",
+      "passed": true
+    },
+    {
+      "name": "fashion_mnist/cnn_no_pool_gap/2: sample sizes, checkpoint selection, and metrics",
+      "passed": true
+    },
+    {
+      "name": "mnist/mlp: independent confirmation mean and sample SD",
+      "passed": true
+    },
+    {
+      "name": "mnist/cnn_max: independent confirmation mean and sample SD",
+      "passed": true
+    },
+    {
+      "name": "mnist/cnn_avg: independent confirmation mean and sample SD",
+      "passed": true
+    },
+    {
+      "name": "mnist/cnn_subsample: independent confirmation mean and sample SD",
+      "passed": true
+    },
+    {
+      "name": "mnist/cnn_max_gap: independent confirmation mean and sample SD",
+      "passed": true
+    },
+    {
+      "name": "mnist/cnn_no_pool_gap: independent confirmation mean and sample SD",
+      "passed": true
+    },
+    {
+      "name": "fashion_mnist/mlp: independent confirmation mean and sample SD",
+      "passed": true
+    },
+    {
+      "name": "fashion_mnist/cnn_max: independent confirmation mean and sample SD",
+      "passed": true
+    },
+    {
+      "name": "fashion_mnist/cnn_avg: independent confirmation mean and sample SD",
+      "passed": true
+    },
+    {
+      "name": "fashion_mnist/cnn_subsample: independent confirmation mean and sample SD",
+      "passed": true
+    },
+    {
+      "name": "fashion_mnist/cnn_max_gap: independent confirmation mean and sample SD",
+      "passed": true
+    },
+    {
+      "name": "fashion_mnist/cnn_no_pool_gap: independent confirmation mean and sample SD",
+      "passed": true
+    },
+    {
+      "name": "valid recorded execution durations",
+      "passed": true
+    }
+  ],
+  "validation_scope": "Independent CSV aggregation with Python statistics.stdev (sample SD, ddof=1), sample-count and completed-run identity checks, and runtime calculations. The recorded confirmation protocol supplies checkpoint and exclusion checks; this generator does not rerun inference or independently reconstruct predictions.",
+  "confirmation_summary_recomputed": [
+    {
+      "dataset": "mnist",
+      "model": "mlp",
+      "n_seeds": 3,
+      "confirmation_n_per_seed": 9500,
+      "accuracy_fraction": {
+        "mean": 0.9731578947368421,
+        "sample_sd": 0.0007590634264134535,
+        "per_seed": {
+          "0": 0.9729473684210527,
+          "1": 0.974,
+          "2": 0.9725263157894737
+        }
+      },
+      "loss": {
+        "mean": 0.08835759292569077,
+        "sample_sd": 0.004296633760807795,
+        "per_seed": {
+          "0": 0.08471916821128443,
+          "1": 0.08725576764658878,
+          "2": 0.09309784291919909
+        }
+      },
+      "accuracy_percent_mean": 97.3157894736842,
+      "accuracy_percent_sample_sd": 0.07590634264134535
+    },
+    {
+      "dataset": "mnist",
+      "model": "cnn_max",
+      "n_seeds": 3,
+      "confirmation_n_per_seed": 9500,
+      "accuracy_fraction": {
+        "mean": 0.9881052631578947,
+        "sample_sd": 0.001343910035242503,
+        "per_seed": {
+          "0": 0.9892631578947368,
+          "1": 0.988421052631579,
+          "2": 0.9866315789473684
+        }
+      },
+      "loss": {
+        "mean": 0.038273820745317565,
+        "sample_sd": 0.004844770306093205,
+        "per_seed": {
+          "0": 0.033193227933425655,
+          "1": 0.03878619165247992,
+          "2": 0.0428420426500471
+        }
+      },
+      "accuracy_percent_mean": 98.81052631578947,
+      "accuracy_percent_sample_sd": 0.1343910035242503
+    },
+    {
+      "dataset": "mnist",
+      "model": "cnn_avg",
+      "n_seeds": 3,
+      "confirmation_n_per_seed": 9500,
+      "accuracy_fraction": {
+        "mean": 0.9885964912280701,
+        "sample_sd": 0.0007008766440504742,
+        "per_seed": {
+          "0": 0.9889473684210527,
+          "1": 0.9877894736842106,
+          "2": 0.9890526315789474
+        }
+      },
+      "loss": {
+        "mean": 0.03785941800769222,
+        "sample_sd": 0.002184956010169247,
+        "per_seed": {
+          "0": 0.036856613870318,
+          "1": 0.04036576911885487,
+          "2": 0.0363558710339038
+        }
+      },
+      "accuracy_percent_mean": 98.85964912280701,
+      "accuracy_percent_sample_sd": 0.07008766440504742
+    },
+    {
+      "dataset": "mnist",
+      "model": "cnn_subsample",
+      "n_seeds": 3,
+      "confirmation_n_per_seed": 9500,
+      "accuracy_fraction": {
+        "mean": 0.9827719298245614,
+        "sample_sd": 0.001353494843648163,
+        "per_seed": {
+          "0": 0.9822105263157894,
+          "1": 0.9817894736842105,
+          "2": 0.9843157894736843
+        }
+      },
+      "loss": {
+        "mean": 0.058283940077089424,
+        "sample_sd": 0.007314196998382262,
+        "per_seed": {
+          "0": 0.05772871370064585,
+          "1": 0.0658599277750442,
+          "2": 0.05126317875557824
+        }
+      },
+      "accuracy_percent_mean": 98.27719298245614,
+      "accuracy_percent_sample_sd": 0.1353494843648163
+    },
+    {
+      "dataset": "mnist",
+      "model": "cnn_max_gap",
+      "n_seeds": 3,
+      "confirmation_n_per_seed": 9500,
+      "accuracy_fraction": {
+        "mean": 0.9691578947368421,
+        "sample_sd": 0.0030344284853472845,
+        "per_seed": {
+          "0": 0.972421052631579,
+          "1": 0.9686315789473684,
+          "2": 0.966421052631579
+        }
+      },
+      "loss": {
+        "mean": 0.10057850172540599,
+        "sample_sd": 0.005547214158765405,
+        "per_seed": {
+          "0": 0.09432992895967082,
+          "1": 0.1024829156900707,
+          "2": 0.1049226605264764
+        }
+      },
+      "accuracy_percent_mean": 96.91578947368421,
+      "accuracy_percent_sample_sd": 0.30344284853472847
+    },
+    {
+      "dataset": "mnist",
+      "model": "cnn_no_pool_gap",
+      "n_seeds": 3,
+      "confirmation_n_per_seed": 9500,
+      "accuracy_fraction": {
+        "mean": 0.9532280701754386,
+        "sample_sd": 0.0033226050810274037,
+        "per_seed": {
+          "0": 0.956421052631579,
+          "1": 0.9534736842105264,
+          "2": 0.9497894736842105
+        }
+      },
+      "loss": {
+        "mean": 0.15375874475847212,
+        "sample_sd": 0.01847281138808698,
+        "per_seed": {
+          "0": 0.1347060099651939,
+          "1": 0.15497910630075556,
+          "2": 0.1715911180094669
+        }
+      },
+      "accuracy_percent_mean": 95.32280701754387,
+      "accuracy_percent_sample_sd": 0.3322605081027404
+    },
+    {
+      "dataset": "fashion_mnist",
+      "model": "mlp",
+      "n_seeds": 3,
+      "confirmation_n_per_seed": 9500,
+      "accuracy_fraction": {
+        "mean": 0.874421052631579,
+        "sample_sd": 0.004065938508595366,
+        "per_seed": {
+          "0": 0.8752631578947369,
+          "1": 0.87,
+          "2": 0.878
+        }
+      },
+      "loss": {
+        "mean": 0.35281414749747825,
+        "sample_sd": 0.006179171532980011,
+        "per_seed": {
+          "0": 0.35017176477532636,
+          "1": 0.35987515775780926,
+          "2": 0.3483955199592992
+        }
+      },
+      "accuracy_percent_mean": 87.4421052631579,
+      "accuracy_percent_sample_sd": 0.40659385085953664
+    },
+    {
+      "dataset": "fashion_mnist",
+      "model": "cnn_max",
+      "n_seeds": 3,
+      "confirmation_n_per_seed": 9500,
+      "accuracy_fraction": {
+        "mean": 0.8914736842105263,
+        "sample_sd": 0.0030453633982082807,
+        "per_seed": {
+          "0": 0.8949473684210526,
+          "1": 0.8902105263157895,
+          "2": 0.8892631578947369
+        }
+      },
+      "loss": {
+        "mean": 0.3043686437104878,
+        "sample_sd": 0.004269246691697081,
+        "per_seed": {
+          "0": 0.30644178844753067,
+          "1": 0.3072054446120011,
+          "2": 0.29945869807193154
+        }
+      },
+      "accuracy_percent_mean": 89.14736842105263,
+      "accuracy_percent_sample_sd": 0.30453633982082806
+    },
+    {
+      "dataset": "fashion_mnist",
+      "model": "cnn_avg",
+      "n_seeds": 3,
+      "confirmation_n_per_seed": 9500,
+      "accuracy_fraction": {
+        "mean": 0.8958947368421053,
+        "sample_sd": 0.001280581585325957,
+        "per_seed": {
+          "0": 0.8952631578947369,
+          "1": 0.8973684210526316,
+          "2": 0.8950526315789473
+        }
+      },
+      "loss": {
+        "mean": 0.2951876067027711,
+        "sample_sd": 0.006140129846655959,
+        "per_seed": {
+          "0": 0.3015388281470851,
+          "1": 0.28928295143027055,
+          "2": 0.2947410405309577
+        }
+      },
+      "accuracy_percent_mean": 89.58947368421053,
+      "accuracy_percent_sample_sd": 0.1280581585325957
+    },
+    {
+      "dataset": "fashion_mnist",
+      "model": "cnn_subsample",
+      "n_seeds": 3,
+      "confirmation_n_per_seed": 9500,
+      "accuracy_fraction": {
+        "mean": 0.8769473684210526,
+        "sample_sd": 0.0027348170645824336,
+        "per_seed": {
+          "0": 0.8753684210526316,
+          "1": 0.8801052631578947,
+          "2": 0.8753684210526316
+        }
+      },
+      "loss": {
+        "mean": 0.35380565501095956,
+        "sample_sd": 0.012297176551022072,
+        "per_seed": {
+          "0": 0.36525920115019145,
+          "1": 0.3408102670970716,
+          "2": 0.3553474967856156
+        }
+      },
+      "accuracy_percent_mean": 87.69473684210526,
+      "accuracy_percent_sample_sd": 0.2734817064582434
+    },
+    {
+      "dataset": "fashion_mnist",
+      "model": "cnn_max_gap",
+      "n_seeds": 3,
+      "confirmation_n_per_seed": 9500,
+      "accuracy_fraction": {
+        "mean": 0.8411228070175438,
+        "sample_sd": 0.005510336128355548,
+        "per_seed": {
+          "0": 0.8390526315789474,
+          "1": 0.8473684210526315,
+          "2": 0.8369473684210527
+        }
+      },
+      "loss": {
+        "mean": 0.43438420901382174,
+        "sample_sd": 0.007427100326581353,
+        "per_seed": {
+          "0": 0.43999923445049083,
+          "1": 0.42596283521150285,
+          "2": 0.43719055737947166
+        }
+      },
+      "accuracy_percent_mean": 84.11228070175439,
+      "accuracy_percent_sample_sd": 0.5510336128355547
+    },
+    {
+      "dataset": "fashion_mnist",
+      "model": "cnn_no_pool_gap",
+      "n_seeds": 3,
+      "confirmation_n_per_seed": 9500,
+      "accuracy_fraction": {
+        "mean": 0.8155087719298245,
+        "sample_sd": 0.004160669737976497,
+        "per_seed": {
+          "0": 0.812,
+          "1": 0.8144210526315789,
+          "2": 0.8201052631578948
+        }
+      },
+      "loss": {
+        "mean": 0.5064377909208598,
+        "sample_sd": 0.011308184547752306,
+        "per_seed": {
+          "0": 0.5124884580311022,
+          "1": 0.513433291083888,
+          "2": 0.49339162364758943
+        }
+      },
+      "accuracy_percent_mean": 81.55087719298245,
+      "accuracy_percent_sample_sd": 0.41606697379764973
+    }
+  ],
+  "confirmation_per_seed": [
+    {
+      "dataset": "mnist",
+      "model": "mlp",
+      "seed": 0,
+      "parameters": 44530,
+      "best_epoch": 13,
+      "confirmation_n": 9500,
+      "excluded_pilot_n": 500,
+      "confirmation_correct": 9243,
+      "confirmation_accuracy_fraction": 0.9729473684210527,
+      "confirmation_loss": 0.08471916821128443,
+      "checkpoint_sha256_recorded_by_evaluator": "0bf23d0a25c6ae76fdd4e7c24bdad65e918388ab90fd2f992a24943e14a9111a",
+      "training_seconds_including_jit_and_validation": 9.96038226799999
+    },
+    {
+      "dataset": "mnist",
+      "model": "mlp",
+      "seed": 1,
+      "parameters": 44530,
+      "best_epoch": 12,
+      "confirmation_n": 9500,
+      "excluded_pilot_n": 500,
+      "confirmation_correct": 9253,
+      "confirmation_accuracy_fraction": 0.974,
+      "confirmation_loss": 0.08725576764658878,
+      "checkpoint_sha256_recorded_by_evaluator": "181d14014c606fe50fb10870e2883c89a324178c62b9012a78af8edd14b3b2fd",
+      "training_seconds_including_jit_and_validation": 9.054014464000034
+    },
+    {
+      "dataset": "mnist",
+      "model": "mlp",
+      "seed": 2,
+      "parameters": 44530,
+      "best_epoch": 15,
+      "confirmation_n": 9500,
+      "excluded_pilot_n": 500,
+      "confirmation_correct": 9239,
+      "confirmation_accuracy_fraction": 0.9725263157894737,
+      "confirmation_loss": 0.09309784291919909,
+      "checkpoint_sha256_recorded_by_evaluator": "9f619ae314d80daf14ee4d0bbeb9cc8d9c5d17b5716f9fff076dc3b680a544e6",
+      "training_seconds_including_jit_and_validation": 9.110917279999967
+    },
+    {
+      "dataset": "mnist",
+      "model": "cnn_max",
+      "seed": 0,
+      "parameters": 44426,
+      "best_epoch": 8,
+      "confirmation_n": 9500,
+      "excluded_pilot_n": 500,
+      "confirmation_correct": 9398,
+      "confirmation_accuracy_fraction": 0.9892631578947368,
+      "confirmation_loss": 0.033193227933425655,
+      "checkpoint_sha256_recorded_by_evaluator": "ebc6c34a3b0753f0988f12355eba72a33f5fe420e8a8954bf72ca3b54b0d694a",
+      "training_seconds_including_jit_and_validation": 68.00392676399997
+    },
+    {
+      "dataset": "mnist",
+      "model": "cnn_max",
+      "seed": 1,
+      "parameters": 44426,
+      "best_epoch": 12,
+      "confirmation_n": 9500,
+      "excluded_pilot_n": 500,
+      "confirmation_correct": 9390,
+      "confirmation_accuracy_fraction": 0.988421052631579,
+      "confirmation_loss": 0.03878619165247992,
+      "checkpoint_sha256_recorded_by_evaluator": "a35d35ca7577000d7e8f35c9debad0243a52d27ee8bbed8aa17697f3c377dce1",
+      "training_seconds_including_jit_and_validation": 68.09712091200004
+    },
+    {
+      "dataset": "mnist",
+      "model": "cnn_max",
+      "seed": 2,
+      "parameters": 44426,
+      "best_epoch": 5,
+      "confirmation_n": 9500,
+      "excluded_pilot_n": 500,
+      "confirmation_correct": 9373,
+      "confirmation_accuracy_fraction": 0.9866315789473684,
+      "confirmation_loss": 0.0428420426500471,
+      "checkpoint_sha256_recorded_by_evaluator": "522fa22b8aef090f3b424cf4cd51bc8d0c504aeec7a96799edfad43a23e307fa",
+      "training_seconds_including_jit_and_validation": 75.74013454299995
+    },
+    {
+      "dataset": "mnist",
+      "model": "cnn_avg",
+      "seed": 0,
+      "parameters": 44426,
+      "best_epoch": 14,
+      "confirmation_n": 9500,
+      "excluded_pilot_n": 500,
+      "confirmation_correct": 9395,
+      "confirmation_accuracy_fraction": 0.9889473684210527,
+      "confirmation_loss": 0.036856613870318,
+      "checkpoint_sha256_recorded_by_evaluator": "a8d4fd5f8ecd10fa54c36c13236eecc8d01be5cb8b810593c07a9aa04bf26dac",
+      "training_seconds_including_jit_and_validation": 64.27288667100004
+    },
+    {
+      "dataset": "mnist",
+      "model": "cnn_avg",
+      "seed": 1,
+      "parameters": 44426,
+      "best_epoch": 13,
+      "confirmation_n": 9500,
+      "excluded_pilot_n": 500,
+      "confirmation_correct": 9384,
+      "confirmation_accuracy_fraction": 0.9877894736842106,
+      "confirmation_loss": 0.04036576911885487,
+      "checkpoint_sha256_recorded_by_evaluator": "3043997c6b2a736be35203565bff09e993f70eef7ca4c2bf629c9f81b1ba8002",
+      "training_seconds_including_jit_and_validation": 55.90737630500007
+    },
+    {
+      "dataset": "mnist",
+      "model": "cnn_avg",
+      "seed": 2,
+      "parameters": 44426,
+      "best_epoch": 15,
+      "confirmation_n": 9500,
+      "excluded_pilot_n": 500,
+      "confirmation_correct": 9396,
+      "confirmation_accuracy_fraction": 0.9890526315789474,
+      "confirmation_loss": 0.0363558710339038,
+      "checkpoint_sha256_recorded_by_evaluator": "fe8ae47f50e4d21a20efdc8796dd844ae4556bc07371181af45a71893d06254e",
+      "training_seconds_including_jit_and_validation": 57.51126371200007
+    },
+    {
+      "dataset": "mnist",
+      "model": "cnn_subsample",
+      "seed": 0,
+      "parameters": 44426,
+      "best_epoch": 8,
+      "confirmation_n": 9500,
+      "excluded_pilot_n": 500,
+      "confirmation_correct": 9331,
+      "confirmation_accuracy_fraction": 0.9822105263157894,
+      "confirmation_loss": 0.05772871370064585,
+      "checkpoint_sha256_recorded_by_evaluator": "da9539252f44f11591ef22b57f67c7786e5d8237d7c0f2ce0c9c136d571a2a05",
+      "training_seconds_including_jit_and_validation": 54.14386515000001
+    },
+    {
+      "dataset": "mnist",
+      "model": "cnn_subsample",
+      "seed": 1,
+      "parameters": 44426,
+      "best_epoch": 10,
+      "confirmation_n": 9500,
+      "excluded_pilot_n": 500,
+      "confirmation_correct": 9327,
+      "confirmation_accuracy_fraction": 0.9817894736842105,
+      "confirmation_loss": 0.0658599277750442,
+      "checkpoint_sha256_recorded_by_evaluator": "ceb8dcae252f54bfa9a05eb6f7f436547e157010e4b72ee7623e8f678412808a",
+      "training_seconds_including_jit_and_validation": 50.92041725299987
+    },
+    {
+      "dataset": "mnist",
+      "model": "cnn_subsample",
+      "seed": 2,
+      "parameters": 44426,
+      "best_epoch": 12,
+      "confirmation_n": 9500,
+      "excluded_pilot_n": 500,
+      "confirmation_correct": 9351,
+      "confirmation_accuracy_fraction": 0.9843157894736843,
+      "confirmation_loss": 0.05126317875557824,
+      "checkpoint_sha256_recorded_by_evaluator": "7d50a79f1f147b2a1c7a6aacacc8b1a5e450ae0bdeb66b89233a120737f20ca5",
+      "training_seconds_including_jit_and_validation": 53.867108357999996
+    },
+    {
+      "dataset": "mnist",
+      "model": "cnn_max_gap",
+      "seed": 0,
+      "parameters": 15626,
+      "best_epoch": 15,
+      "confirmation_n": 9500,
+      "excluded_pilot_n": 500,
+      "confirmation_correct": 9238,
+      "confirmation_accuracy_fraction": 0.972421052631579,
+      "confirmation_loss": 0.09432992895967082,
+      "checkpoint_sha256_recorded_by_evaluator": "76b735091549fbfdd727cc610cca58c0a227e6cceb9ba60a9e79d84354cca3df",
+      "training_seconds_including_jit_and_validation": 72.24822257200003
+    },
+    {
+      "dataset": "mnist",
+      "model": "cnn_max_gap",
+      "seed": 1,
+      "parameters": 15626,
+      "best_epoch": 15,
+      "confirmation_n": 9500,
+      "excluded_pilot_n": 500,
+      "confirmation_correct": 9202,
+      "confirmation_accuracy_fraction": 0.9686315789473684,
+      "confirmation_loss": 0.1024829156900707,
+      "checkpoint_sha256_recorded_by_evaluator": "77f0d9fd86fc4e687fac23bbfb232f40e91dd1308af13b402f8ed80ebb23e8b4",
+      "training_seconds_including_jit_and_validation": 68.87359050500004
+    },
+    {
+      "dataset": "mnist",
+      "model": "cnn_max_gap",
+      "seed": 2,
+      "parameters": 15626,
+      "best_epoch": 15,
+      "confirmation_n": 9500,
+      "excluded_pilot_n": 500,
+      "confirmation_correct": 9181,
+      "confirmation_accuracy_fraction": 0.966421052631579,
+      "confirmation_loss": 0.1049226605264764,
+      "checkpoint_sha256_recorded_by_evaluator": "2c699a342d4c738d97200aa853c15aca1df8210e15e8ab6bb812743d0004cd3e",
+      "training_seconds_including_jit_and_validation": 72.58464668599981
+    },
+    {
+      "dataset": "mnist",
+      "model": "cnn_no_pool_gap",
+      "seed": 0,
+      "parameters": 15626,
+      "best_epoch": 14,
+      "confirmation_n": 9500,
+      "excluded_pilot_n": 500,
+      "confirmation_correct": 9086,
+      "confirmation_accuracy_fraction": 0.956421052631579,
+      "confirmation_loss": 0.1347060099651939,
+      "checkpoint_sha256_recorded_by_evaluator": "b88a6881d8f4a4e1cd487a491265800dd57b041c42e6050997ede6e01784fe76",
+      "training_seconds_including_jit_and_validation": 99.73178112999994
+    },
+    {
+      "dataset": "mnist",
+      "model": "cnn_no_pool_gap",
+      "seed": 1,
+      "parameters": 15626,
+      "best_epoch": 14,
+      "confirmation_n": 9500,
+      "excluded_pilot_n": 500,
+      "confirmation_correct": 9058,
+      "confirmation_accuracy_fraction": 0.9534736842105264,
+      "confirmation_loss": 0.15497910630075556,
+      "checkpoint_sha256_recorded_by_evaluator": "724039d04c4cfc7cf5a53cad011d08cd84d2f94b59817b00560853c9fb8b2ea8",
+      "training_seconds_including_jit_and_validation": 102.57317947499996
+    },
+    {
+      "dataset": "mnist",
+      "model": "cnn_no_pool_gap",
+      "seed": 2,
+      "parameters": 15626,
+      "best_epoch": 15,
+      "confirmation_n": 9500,
+      "excluded_pilot_n": 500,
+      "confirmation_correct": 9023,
+      "confirmation_accuracy_fraction": 0.9497894736842105,
+      "confirmation_loss": 0.1715911180094669,
+      "checkpoint_sha256_recorded_by_evaluator": "c1368cf2b8ec10439f6e1c87fabfb02d1a028ff811dd2b2d1c4157982cd4f57c",
+      "training_seconds_including_jit_and_validation": 104.41479806400002
+    },
+    {
+      "dataset": "fashion_mnist",
+      "model": "mlp",
+      "seed": 0,
+      "parameters": 44530,
+      "best_epoch": 14,
+      "confirmation_n": 9500,
+      "excluded_pilot_n": 500,
+      "confirmation_correct": 8315,
+      "confirmation_accuracy_fraction": 0.8752631578947369,
+      "confirmation_loss": 0.35017176477532636,
+      "checkpoint_sha256_recorded_by_evaluator": "0cf40e4b2cf55631931349876a83993b112088d63cff94a9d46777bdb1254ae5",
+      "training_seconds_including_jit_and_validation": 9.961327789000052
+    },
+    {
+      "dataset": "fashion_mnist",
+      "model": "mlp",
+      "seed": 1,
+      "parameters": 44530,
+      "best_epoch": 14,
+      "confirmation_n": 9500,
+      "excluded_pilot_n": 500,
+      "confirmation_correct": 8265,
+      "confirmation_accuracy_fraction": 0.87,
+      "confirmation_loss": 0.35987515775780926,
+      "checkpoint_sha256_recorded_by_evaluator": "c3e723775d33c8378eda3b8d787330fe6b04a312fd581bcbfbe0dd8be0daf4f1",
+      "training_seconds_including_jit_and_validation": 10.755491843999835
+    },
+    {
+      "dataset": "fashion_mnist",
+      "model": "mlp",
+      "seed": 2,
+      "parameters": 44530,
+      "best_epoch": 15,
+      "confirmation_n": 9500,
+      "excluded_pilot_n": 500,
+      "confirmation_correct": 8341,
+      "confirmation_accuracy_fraction": 0.878,
+      "confirmation_loss": 0.3483955199592992,
+      "checkpoint_sha256_recorded_by_evaluator": "b34ddd0342f46568de8b23b2da185369502e51b9cffbdebd70b9bc69ae15dee4",
+      "training_seconds_including_jit_and_validation": 12.829059025999868
+    },
+    {
+      "dataset": "fashion_mnist",
+      "model": "cnn_max",
+      "seed": 0,
+      "parameters": 44426,
+      "best_epoch": 14,
+      "confirmation_n": 9500,
+      "excluded_pilot_n": 500,
+      "confirmation_correct": 8502,
+      "confirmation_accuracy_fraction": 0.8949473684210526,
+      "confirmation_loss": 0.30644178844753067,
+      "checkpoint_sha256_recorded_by_evaluator": "93658725933b86ea5216cb06db3a6e9569ce61ef347b1d4b8253d6e87880b884",
+      "training_seconds_including_jit_and_validation": 75.44587946999991
+    },
+    {
+      "dataset": "fashion_mnist",
+      "model": "cnn_max",
+      "seed": 1,
+      "parameters": 44426,
+      "best_epoch": 13,
+      "confirmation_n": 9500,
+      "excluded_pilot_n": 500,
+      "confirmation_correct": 8457,
+      "confirmation_accuracy_fraction": 0.8902105263157895,
+      "confirmation_loss": 0.3072054446120011,
+      "checkpoint_sha256_recorded_by_evaluator": "c0a09df7db3bfad82c31695ff452816dbf8f73da11a48c81fcedb1d27b0037ea",
+      "training_seconds_including_jit_and_validation": 68.21606319600005
+    },
+    {
+      "dataset": "fashion_mnist",
+      "model": "cnn_max",
+      "seed": 2,
+      "parameters": 44426,
+      "best_epoch": 14,
+      "confirmation_n": 9500,
+      "excluded_pilot_n": 500,
+      "confirmation_correct": 8448,
+      "confirmation_accuracy_fraction": 0.8892631578947369,
+      "confirmation_loss": 0.29945869807193154,
+      "checkpoint_sha256_recorded_by_evaluator": "d8725a3e8a14944fd72346216701a06f7e3254d45d9796eb964598a53a27cb3d",
+      "training_seconds_including_jit_and_validation": 74.10251557400011
+    },
+    {
+      "dataset": "fashion_mnist",
+      "model": "cnn_avg",
+      "seed": 0,
+      "parameters": 44426,
+      "best_epoch": 14,
+      "confirmation_n": 9500,
+      "excluded_pilot_n": 500,
+      "confirmation_correct": 8505,
+      "confirmation_accuracy_fraction": 0.8952631578947369,
+      "confirmation_loss": 0.3015388281470851,
+      "checkpoint_sha256_recorded_by_evaluator": "50ecdc970133a4ea57bf63cc04db6525cd94b6ee56687704b97c73bbff1a064b",
+      "training_seconds_including_jit_and_validation": 61.00509163700008
+    },
+    {
+      "dataset": "fashion_mnist",
+      "model": "cnn_avg",
+      "seed": 1,
+      "parameters": 44426,
+      "best_epoch": 15,
+      "confirmation_n": 9500,
+      "excluded_pilot_n": 500,
+      "confirmation_correct": 8525,
+      "confirmation_accuracy_fraction": 0.8973684210526316,
+      "confirmation_loss": 0.28928295143027055,
+      "checkpoint_sha256_recorded_by_evaluator": "cd1fdaac5a780fb86cb91876410d0deb8a8f92392acfc9778fa3edd0c072953a",
+      "training_seconds_including_jit_and_validation": 57.20141244699994
+    },
+    {
+      "dataset": "fashion_mnist",
+      "model": "cnn_avg",
+      "seed": 2,
+      "parameters": 44426,
+      "best_epoch": 15,
+      "confirmation_n": 9500,
+      "excluded_pilot_n": 500,
+      "confirmation_correct": 8503,
+      "confirmation_accuracy_fraction": 0.8950526315789473,
+      "confirmation_loss": 0.2947410405309577,
+      "checkpoint_sha256_recorded_by_evaluator": "0cbfd50655913d42e38b59235fc0bc92add91d9997c8f226c662c3ed48ada6ea",
+      "training_seconds_including_jit_and_validation": 57.128338560999964
+    },
+    {
+      "dataset": "fashion_mnist",
+      "model": "cnn_subsample",
+      "seed": 0,
+      "parameters": 44426,
+      "best_epoch": 11,
+      "confirmation_n": 9500,
+      "excluded_pilot_n": 500,
+      "confirmation_correct": 8316,
+      "confirmation_accuracy_fraction": 0.8753684210526316,
+      "confirmation_loss": 0.36525920115019145,
+      "checkpoint_sha256_recorded_by_evaluator": "8530436fc9e33d260501dea7a1dec84a51fa055bd1feb41cd22a5c4db369bffb",
+      "training_seconds_including_jit_and_validation": 54.79721723700004
+    },
+    {
+      "dataset": "fashion_mnist",
+      "model": "cnn_subsample",
+      "seed": 1,
+      "parameters": 44426,
+      "best_epoch": 9,
+      "confirmation_n": 9500,
+      "excluded_pilot_n": 500,
+      "confirmation_correct": 8361,
+      "confirmation_accuracy_fraction": 0.8801052631578947,
+      "confirmation_loss": 0.3408102670970716,
+      "checkpoint_sha256_recorded_by_evaluator": "bc0ce075e5bd7b1dbf1b6228a6251a0fba55ea8003ee91e42ece45b34f00763e",
+      "training_seconds_including_jit_and_validation": 58.161927946000105
+    },
+    {
+      "dataset": "fashion_mnist",
+      "model": "cnn_subsample",
+      "seed": 2,
+      "parameters": 44426,
+      "best_epoch": 13,
+      "confirmation_n": 9500,
+      "excluded_pilot_n": 500,
+      "confirmation_correct": 8316,
+      "confirmation_accuracy_fraction": 0.8753684210526316,
+      "confirmation_loss": 0.3553474967856156,
+      "checkpoint_sha256_recorded_by_evaluator": "2d5778021ab7540750e50b2753d8c06d2f0e2ce9d43ccac8de54b819666f6bd1",
+      "training_seconds_including_jit_and_validation": 85.35306495299983
+    },
+    {
+      "dataset": "fashion_mnist",
+      "model": "cnn_max_gap",
+      "seed": 0,
+      "parameters": 15626,
+      "best_epoch": 15,
+      "confirmation_n": 9500,
+      "excluded_pilot_n": 500,
+      "confirmation_correct": 7971,
+      "confirmation_accuracy_fraction": 0.8390526315789474,
+      "confirmation_loss": 0.43999923445049083,
+      "checkpoint_sha256_recorded_by_evaluator": "66dc1d11ae273f62bacb826cc39c1a3d8d6f4e03af7cbf616fcadd0a24244d89",
+      "training_seconds_including_jit_and_validation": 75.74035787000003
+    },
+    {
+      "dataset": "fashion_mnist",
+      "model": "cnn_max_gap",
+      "seed": 1,
+      "parameters": 15626,
+      "best_epoch": 15,
+      "confirmation_n": 9500,
+      "excluded_pilot_n": 500,
+      "confirmation_correct": 8050,
+      "confirmation_accuracy_fraction": 0.8473684210526315,
+      "confirmation_loss": 0.42596283521150285,
+      "checkpoint_sha256_recorded_by_evaluator": "0573ef30b367120434ba4b5066d8668082cae4ea073197b569f282824faf0d63",
+      "training_seconds_including_jit_and_validation": 72.93330868299972
+    },
+    {
+      "dataset": "fashion_mnist",
+      "model": "cnn_max_gap",
+      "seed": 2,
+      "parameters": 15626,
+      "best_epoch": 15,
+      "confirmation_n": 9500,
+      "excluded_pilot_n": 500,
+      "confirmation_correct": 7951,
+      "confirmation_accuracy_fraction": 0.8369473684210527,
+      "confirmation_loss": 0.43719055737947166,
+      "checkpoint_sha256_recorded_by_evaluator": "624ff64be35464c07c8ef52f50449db675d32711d7cc6cf47b44d5f3ddbc7f39",
+      "training_seconds_including_jit_and_validation": 68.17962151099982
+    },
+    {
+      "dataset": "fashion_mnist",
+      "model": "cnn_no_pool_gap",
+      "seed": 0,
+      "parameters": 15626,
+      "best_epoch": 15,
+      "confirmation_n": 9500,
+      "excluded_pilot_n": 500,
+      "confirmation_correct": 7714,
+      "confirmation_accuracy_fraction": 0.812,
+      "confirmation_loss": 0.5124884580311022,
+      "checkpoint_sha256_recorded_by_evaluator": "a176a1328938359f4e20866e9387aae0dc493cab2544ba5d62f4d486e3cf5c15",
+      "training_seconds_including_jit_and_validation": 108.33337265099999
+    },
+    {
+      "dataset": "fashion_mnist",
+      "model": "cnn_no_pool_gap",
+      "seed": 1,
+      "parameters": 15626,
+      "best_epoch": 14,
+      "confirmation_n": 9500,
+      "excluded_pilot_n": 500,
+      "confirmation_correct": 7737,
+      "confirmation_accuracy_fraction": 0.8144210526315789,
+      "confirmation_loss": 0.513433291083888,
+      "checkpoint_sha256_recorded_by_evaluator": "dbcef3b0c0139bb743c7839a307b728a7d78612adcfceabf544dcd4abf0c1586",
+      "training_seconds_including_jit_and_validation": 111.50339708199999
+    },
+    {
+      "dataset": "fashion_mnist",
+      "model": "cnn_no_pool_gap",
+      "seed": 2,
+      "parameters": 15626,
+      "best_epoch": 14,
+      "confirmation_n": 9500,
+      "excluded_pilot_n": 500,
+      "confirmation_correct": 7791,
+      "confirmation_accuracy_fraction": 0.8201052631578948,
+      "confirmation_loss": 0.49339162364758943,
+      "checkpoint_sha256_recorded_by_evaluator": "b82609ece4d4fccec868d861f940343ae8bd6664ae8bbb2cff55a279b7d3bb55",
+      "training_seconds_including_jit_and_validation": 108.91440377899971
+    }
+  ],
+  "timing_calculations": {
+    "notebook_started_utc": "2026-12-19T06:45:51.121394+00:00",
+    "notebook_completed_utc": "2026-12-19T07:25:15.682624+00:00",
+    "notebook_wall_seconds": 2364.56123,
+    "notebook_wall_minutes": 39.40935383333333,
+    "notebook_wall_definition": "Difference between completed notebook metadata execution_provenance timestamps.",
+    "training_timer_count": 36,
+    "training_timer_seconds_by_row": [
+      9.96038226799999,
+      9.054014464000034,
+      9.110917279999967,
+      68.00392676399997,
+      68.09712091200004,
+      75.74013454299995,
+      64.27288667100004,
+      55.90737630500007,
+      57.51126371200007,
+      54.14386515000001,
+      50.92041725299987,
+      53.867108357999996,
+      72.24822257200003,
+      68.87359050500004,
+      72.58464668599981,
+      99.73178112999994,
+      102.57317947499996,
+      104.41479806400002,
+      9.961327789000052,
+      10.755491843999835,
+      12.829059025999868,
+      75.44587946999991,
+      68.21606319600005,
+      74.10251557400011,
+      61.00509163700008,
+      57.20141244699994,
+      57.128338560999964,
+      54.79721723700004,
+      58.161927946000105,
+      85.35306495299983,
+      75.74035787000003,
+      72.93330868299972,
+      68.17962151099982,
+      108.33337265099999,
+      111.50339708199999,
+      108.91440377899971
+    ],
+    "training_timer_sum_seconds": 2267.577483367999,
+    "training_timer_sum_minutes": 37.792958056133315,
+    "training_timer_definition": "math.fsum of the 36 results_per_seed.csv training_seconds_including_jit_and_validation values; not an independently measured end-to-end wall duration.",
+    "confirmation_started_utc": "2026-12-19T07:25:23.684848+00:00",
+    "confirmation_completed_utc": "2026-12-19T07:25:36.411210+00:00",
+    "confirmation_elapsed_seconds": 12.718228237999938,
+    "confirmation_elapsed_minutes": 0.2119704706333323,
+    "confirmation_elapsed_definition": "Recorded confirmation_protocol.json elapsed_seconds from the evaluator's separate monotonic timer; excludes its initial preflight/import setup."
+  },
+  "recorded_training_environment": {
+    "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "versions": {
+      "numpy": "2.5.5",
+      "matplotlib": "3.10.8",
+      "jax": "0.11.1",
+      "jaxlib": "0.11.1"
+    },
+    "devices": [
+      "cpu:0"
+    ],
+    "backend": "cpu",
+    "run_started_utc": "20261219T064553867690Z",
+    "config_id": "37ddbf694e"
+  },
+  "recorded_confirmation_runtime": {
+    "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+    "python_executable": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "versions": {
+      "numpy": "2.5.5",
+      "jax": "0.11.1",
+      "jaxlib": "0.11.1"
+    },
+    "backend": "cpu",
+    "devices": [
+      "cpu:0"
+    ]
+  },
+  "runtime_paragraph_plain_text": "The recorded environment used Python 3.12.16, NumPy 2.5.5, Matplotlib 3.10.8, JAX 0.11.1, and JAXlib 0.11.1, with backend cpu and device cpu:0. Notebook wall duration between its recorded start and completion timestamps was 39.41 minutes. The 36 training-loop timers summed to 37.79 minutes; this is distinct from notebook wall time and excludes test scoring, robustness, and visualization. The separately timed confirmation stage took 0.21 minutes.",
+  "runtime_paragraph_word_count": 64,
+  "display_precision": {
+    "accuracy_percent_decimal_places": 2,
+    "timing_minutes_decimal_places": 2
+  },
+  "outputs": [
+    "generated/full_confirmation_rows.tex",
+    "generated/full_confirmation_macros.tex",
+    "generated/full_runtime.tex",
+    "generated/full_supplementary_provenance.json"
+  ]
+}

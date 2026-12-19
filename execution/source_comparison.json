@@ -1,0 +1,8 @@
+{
+  "original_sha256": "f95627edc7bfaf853120e2e1e1874f6a4b650dc0ae295b8db5dc9b5de28b93c7",
+  "full_sha256": "03ad4e2e77529b7f967a28aeb6879d5373f080786a961ad059231d45d57ccb2e",
+  "changes": [
+    "MODE = \"quick\" -> MODE = \"full\""
+  ],
+  "all_other_source_bytes_identical": true
+}

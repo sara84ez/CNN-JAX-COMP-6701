@@ -1,0 +1,19 @@
+{
+  "status": "completed",
+  "updated_utc": "2026-12-19T07:25:41.446724+00:00",
+  "notebook": "/workspace/scratch/e0663b8cc976/6701_full_update/execution/CNN_JAX_Full_Executed.ipynb",
+  "original_backup": "/workspace/scratch/e0663b8cc976/6701_full_update/qa/notebook_before_finalization/CNN_JAX_Full_Executed.before_documentation_3510f845e668.ipynb",
+  "run_directory": "/workspace/scratch/e0663b8cc976/6701_full_update/cnn_project_runs/full_37ddbf694e_20261219T064553867690Z",
+  "code_cell_count": 16,
+  "notebook_sha256_before": "3510f845e6689122fb7574e0cc7fa34cf75f89fafe0ebfa5f84b1d4bda71e963",
+  "notebook_sha256_after": "dbb13c373c3b5a5c82f9954b303c15b0e04958c50737d5d52cecad5ae7a0b99b",
+  "code_cells_sha256_before": "0f320c8cbcc66641020e4b119fb2a3f903885b1c458300de57c010f2b99f659e",
+  "code_cells_sha256_after": "0f320c8cbcc66641020e4b119fb2a3f903885b1c458300de57c010f2b99f659e",
+  "modified_markdown_cells_1_based": [
+    29,
+    31,
+    33
+  ],
+  "code_executed": false,
+  "confirmation_record_references_notebook_sha256": "3510f845e6689122fb7574e0cc7fa34cf75f89fafe0ebfa5f84b1d4bda71e963"
+}

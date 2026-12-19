@@ -1,0 +1,29 @@
+{
+  "configuration": "original FULL configuration without numerical changes",
+  "expected_runs": 36,
+  "models": [
+    "mlp",
+    "cnn_max",
+    "cnn_avg",
+    "cnn_subsample",
+    "cnn_max_gap",
+    "cnn_no_pool_gap"
+  ],
+  "datasets": [
+    "mnist",
+    "fashion_mnist"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "epochs": 15,
+  "checkpoint_selection": "minimum validation cross-entropy within each run",
+  "primary_test": "all 10000 official test examples per dataset",
+  "additional_confirmation": "official test examples excluding the 500 pilot test indices, evaluated after the fixed experiment",
+  "robustness": "original fixed 2000-example subset; drops relative to its own clean baseline",
+  "no_test_based_tuning": true,
+  "source_sha256": "03ad4e2e77529b7f967a28aeb6879d5373f080786a961ad059231d45d57ccb2e",
+  "recorded_before_execution_utc": "2026-12-19T06:45:51.121577+00:00"
+}

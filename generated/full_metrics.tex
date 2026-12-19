@@ -1,0 +1,429 @@
+% Generated from the verified FULL run by build_full_assets.py.
+% Accuracy scalars are percentages without percent signs; drops are percentage points.
+% SD always means sample standard deviation across three training seeds (ddof=1).
+% Row macros expand directly inside tabular or tabularx.
+\newcommand{\FullConfigID}{37ddbf694e}
+\newcommand{\FullRunCount}{36}
+\newcommand{\FullEpochRowCount}{540}
+\newcommand{\FullRobustnessEvaluationCount}{432}
+\newcommand{\FullSeedCount}{3}
+\newcommand{\FullEpochCount}{15}
+\newcommand{\FullTrainingN}{55{,}000}
+\newcommand{\FullValidationN}{5{,}000}
+\newcommand{\FullTestN}{10{,}000}
+\newcommand{\FullRobustnessN}{2{,}000}
+\newcommand{\FullTrainingProbeN}{5{,}000}
+\newcommand{\FullMLPMNIST}{97.31}
+\newcommand{\FullMLPMNISTSD}{0.07}
+\newcommand{\FullMLPMNISTWithSD}{\ensuremath{97.31 \pm 0.07}}
+\newcommand{\FullMLPMNISTTestLoss}{0.0882}
+\newcommand{\FullMLPMNISTTestLossSD}{0.0039}
+\newcommand{\FullMLPMNISTTestLossWithSD}{\ensuremath{0.0882 \pm 0.0039}}
+\newcommand{\FullMLPMNISTShiftTwoDrop}{20.01}
+\newcommand{\FullMLPMNISTShiftTwoDropSD}{0.94}
+\newcommand{\FullMLPMNISTShiftTwoDropWithSD}{\ensuremath{20.01 \pm 0.94}}
+\newcommand{\FullMLPMNISTNoiseTwentyDrop}{24.20}
+\newcommand{\FullMLPMNISTNoiseTwentyDropSD}{3.64}
+\newcommand{\FullMLPMNISTNoiseTwentyDropWithSD}{\ensuremath{24.20 \pm 3.64}}
+\newcommand{\FullMLPMNISTRobustClean}{97.77}
+\newcommand{\FullMLPMNISTRobustCleanSD}{0.13}
+\newcommand{\FullMLPMNISTRobustCleanWithSD}{\ensuremath{97.77 \pm 0.13}}
+\newcommand{\FullCNNMaxMNIST}{98.83}
+\newcommand{\FullCNNMaxMNISTSD}{0.13}
+\newcommand{\FullCNNMaxMNISTWithSD}{\ensuremath{98.83 \pm 0.13}}
+\newcommand{\FullCNNMaxMNISTTestLoss}{0.0380}
+\newcommand{\FullCNNMaxMNISTTestLossSD}{0.0046}
+\newcommand{\FullCNNMaxMNISTTestLossWithSD}{\ensuremath{0.0380 \pm 0.0046}}
+\newcommand{\FullCNNMaxMNISTShiftTwoDrop}{6.09}
+\newcommand{\FullCNNMaxMNISTShiftTwoDropSD}{1.06}
+\newcommand{\FullCNNMaxMNISTShiftTwoDropWithSD}{\ensuremath{6.09 \pm 1.06}}
+\newcommand{\FullCNNMaxMNISTNoiseTwentyDrop}{1.23}
+\newcommand{\FullCNNMaxMNISTNoiseTwentyDropSD}{0.43}
+\newcommand{\FullCNNMaxMNISTNoiseTwentyDropWithSD}{\ensuremath{1.23 \pm 0.43}}
+\newcommand{\FullCNNMaxMNISTRobustClean}{99.12}
+\newcommand{\FullCNNMaxMNISTRobustCleanSD}{0.10}
+\newcommand{\FullCNNMaxMNISTRobustCleanWithSD}{\ensuremath{99.12 \pm 0.10}}
+\newcommand{\FullCNNAverageMNIST}{98.87}
+\newcommand{\FullCNNAverageMNISTSD}{0.06}
+\newcommand{\FullCNNAverageMNISTWithSD}{\ensuremath{98.87 \pm 0.06}}
+\newcommand{\FullCNNAverageMNISTTestLoss}{0.0371}
+\newcommand{\FullCNNAverageMNISTTestLossSD}{0.0022}
+\newcommand{\FullCNNAverageMNISTTestLossWithSD}{\ensuremath{0.0371 \pm 0.0022}}
+\newcommand{\FullCNNAverageMNISTShiftTwoDrop}{4.70}
+\newcommand{\FullCNNAverageMNISTShiftTwoDropSD}{0.45}
+\newcommand{\FullCNNAverageMNISTShiftTwoDropWithSD}{\ensuremath{4.70 \pm 0.45}}
+\newcommand{\FullCNNAverageMNISTNoiseTwentyDrop}{0.30}
+\newcommand{\FullCNNAverageMNISTNoiseTwentyDropSD}{0.23}
+\newcommand{\FullCNNAverageMNISTNoiseTwentyDropWithSD}{\ensuremath{0.30 \pm 0.23}}
+\newcommand{\FullCNNAverageMNISTRobustClean}{99.00}
+\newcommand{\FullCNNAverageMNISTRobustCleanSD}{0.15}
+\newcommand{\FullCNNAverageMNISTRobustCleanWithSD}{\ensuremath{99.00 \pm 0.15}}
+\newcommand{\FullCNNSubsampleMNIST}{98.31}
+\newcommand{\FullCNNSubsampleMNISTSD}{0.15}
+\newcommand{\FullCNNSubsampleMNISTWithSD}{\ensuremath{98.31 \pm 0.15}}
+\newcommand{\FullCNNSubsampleMNISTTestLoss}{0.0578}
+\newcommand{\FullCNNSubsampleMNISTTestLossSD}{0.0079}
+\newcommand{\FullCNNSubsampleMNISTTestLossWithSD}{\ensuremath{0.0578 \pm 0.0079}}
+\newcommand{\FullCNNSubsampleMNISTShiftTwoDrop}{9.06}
+\newcommand{\FullCNNSubsampleMNISTShiftTwoDropSD}{0.59}
+\newcommand{\FullCNNSubsampleMNISTShiftTwoDropWithSD}{\ensuremath{9.06 \pm 0.59}}
+\newcommand{\FullCNNSubsampleMNISTNoiseTwentyDrop}{1.23}
+\newcommand{\FullCNNSubsampleMNISTNoiseTwentyDropSD}{0.33}
+\newcommand{\FullCNNSubsampleMNISTNoiseTwentyDropWithSD}{\ensuremath{1.23 \pm 0.33}}
+\newcommand{\FullCNNSubsampleMNISTRobustClean}{98.52}
+\newcommand{\FullCNNSubsampleMNISTRobustCleanSD}{0.06}
+\newcommand{\FullCNNSubsampleMNISTRobustCleanWithSD}{\ensuremath{98.52 \pm 0.06}}
+\newcommand{\FullCNNMaxGAPMNIST}{96.92}
+\newcommand{\FullCNNMaxGAPMNISTSD}{0.31}
+\newcommand{\FullCNNMaxGAPMNISTWithSD}{\ensuremath{96.92 \pm 0.31}}
+\newcommand{\FullCNNMaxGAPMNISTTestLoss}{0.0998}
+\newcommand{\FullCNNMaxGAPMNISTTestLossSD}{0.0061}
+\newcommand{\FullCNNMaxGAPMNISTTestLossWithSD}{\ensuremath{0.0998 \pm 0.0061}}
+\newcommand{\FullCNNMaxGAPMNISTShiftTwoDrop}{4.33}
+\newcommand{\FullCNNMaxGAPMNISTShiftTwoDropSD}{0.62}
+\newcommand{\FullCNNMaxGAPMNISTShiftTwoDropWithSD}{\ensuremath{4.33 \pm 0.62}}
+\newcommand{\FullCNNMaxGAPMNISTNoiseTwentyDrop}{43.90}
+\newcommand{\FullCNNMaxGAPMNISTNoiseTwentyDropSD}{2.85}
+\newcommand{\FullCNNMaxGAPMNISTNoiseTwentyDropWithSD}{\ensuremath{43.90 \pm 2.85}}
+\newcommand{\FullCNNMaxGAPMNISTRobustClean}{97.07}
+\newcommand{\FullCNNMaxGAPMNISTRobustCleanSD}{0.33}
+\newcommand{\FullCNNMaxGAPMNISTRobustCleanWithSD}{\ensuremath{97.07 \pm 0.33}}
+\newcommand{\FullCNNNoPoolGAPMNIST}{95.36}
+\newcommand{\FullCNNNoPoolGAPMNISTSD}{0.32}
+\newcommand{\FullCNNNoPoolGAPMNISTWithSD}{\ensuremath{95.36 \pm 0.32}}
+\newcommand{\FullCNNNoPoolGAPMNISTTestLoss}{0.1529}
+\newcommand{\FullCNNNoPoolGAPMNISTTestLossSD}{0.0178}
+\newcommand{\FullCNNNoPoolGAPMNISTTestLossWithSD}{\ensuremath{0.1529 \pm 0.0178}}
+\newcommand{\FullCNNNoPoolGAPMNISTShiftTwoDrop}{14.17}
+\newcommand{\FullCNNNoPoolGAPMNISTShiftTwoDropSD}{1.62}
+\newcommand{\FullCNNNoPoolGAPMNISTShiftTwoDropWithSD}{\ensuremath{14.17 \pm 1.62}}
+\newcommand{\FullCNNNoPoolGAPMNISTNoiseTwentyDrop}{60.22}
+\newcommand{\FullCNNNoPoolGAPMNISTNoiseTwentyDropSD}{8.60}
+\newcommand{\FullCNNNoPoolGAPMNISTNoiseTwentyDropWithSD}{\ensuremath{60.22 \pm 8.60}}
+\newcommand{\FullCNNNoPoolGAPMNISTRobustClean}{95.13}
+\newcommand{\FullCNNNoPoolGAPMNISTRobustCleanSD}{0.34}
+\newcommand{\FullCNNNoPoolGAPMNISTRobustCleanWithSD}{\ensuremath{95.13 \pm 0.34}}
+\newcommand{\FullMLPFashion}{87.44}
+\newcommand{\FullMLPFashionSD}{0.37}
+\newcommand{\FullMLPFashionWithSD}{\ensuremath{87.44 \pm 0.37}}
+\newcommand{\FullMLPFashionTestLoss}{0.3532}
+\newcommand{\FullMLPFashionTestLossSD}{0.0062}
+\newcommand{\FullMLPFashionTestLossWithSD}{\ensuremath{0.3532 \pm 0.0062}}
+\newcommand{\FullMLPFashionShiftTwoDrop}{23.19}
+\newcommand{\FullMLPFashionShiftTwoDropSD}{1.42}
+\newcommand{\FullMLPFashionShiftTwoDropWithSD}{\ensuremath{23.19 \pm 1.42}}
+\newcommand{\FullMLPFashionNoiseTwentyDrop}{15.62}
+\newcommand{\FullMLPFashionNoiseTwentyDropSD}{2.46}
+\newcommand{\FullMLPFashionNoiseTwentyDropWithSD}{\ensuremath{15.62 \pm 2.46}}
+\newcommand{\FullMLPFashionRobustClean}{87.17}
+\newcommand{\FullMLPFashionRobustCleanSD}{0.65}
+\newcommand{\FullMLPFashionRobustCleanWithSD}{\ensuremath{87.17 \pm 0.65}}
+\newcommand{\FullCNNMaxFashion}{89.14}
+\newcommand{\FullCNNMaxFashionSD}{0.30}
+\newcommand{\FullCNNMaxFashionWithSD}{\ensuremath{89.14 \pm 0.30}}
+\newcommand{\FullCNNMaxFashionTestLoss}{0.3047}
+\newcommand{\FullCNNMaxFashionTestLossSD}{0.0054}
+\newcommand{\FullCNNMaxFashionTestLossWithSD}{\ensuremath{0.3047 \pm 0.0054}}
+\newcommand{\FullCNNMaxFashionShiftTwoDrop}{10.70}
+\newcommand{\FullCNNMaxFashionShiftTwoDropSD}{0.75}
+\newcommand{\FullCNNMaxFashionShiftTwoDropWithSD}{\ensuremath{10.70 \pm 0.75}}
+\newcommand{\FullCNNMaxFashionNoiseTwentyDrop}{15.12}
+\newcommand{\FullCNNMaxFashionNoiseTwentyDropSD}{4.21}
+\newcommand{\FullCNNMaxFashionNoiseTwentyDropWithSD}{\ensuremath{15.12 \pm 4.21}}
+\newcommand{\FullCNNMaxFashionRobustClean}{88.47}
+\newcommand{\FullCNNMaxFashionRobustCleanSD}{0.25}
+\newcommand{\FullCNNMaxFashionRobustCleanWithSD}{\ensuremath{88.47 \pm 0.25}}
+\newcommand{\FullCNNAverageFashion}{89.59}
+\newcommand{\FullCNNAverageFashionSD}{0.12}
+\newcommand{\FullCNNAverageFashionWithSD}{\ensuremath{89.59 \pm 0.12}}
+\newcommand{\FullCNNAverageFashionTestLoss}{0.2952}
+\newcommand{\FullCNNAverageFashionTestLossSD}{0.0063}
+\newcommand{\FullCNNAverageFashionTestLossWithSD}{\ensuremath{0.2952 \pm 0.0063}}
+\newcommand{\FullCNNAverageFashionShiftTwoDrop}{10.55}
+\newcommand{\FullCNNAverageFashionShiftTwoDropSD}{0.49}
+\newcommand{\FullCNNAverageFashionShiftTwoDropWithSD}{\ensuremath{10.55 \pm 0.49}}
+\newcommand{\FullCNNAverageFashionNoiseTwentyDrop}{9.47}
+\newcommand{\FullCNNAverageFashionNoiseTwentyDropSD}{2.38}
+\newcommand{\FullCNNAverageFashionNoiseTwentyDropWithSD}{\ensuremath{9.47 \pm 2.38}}
+\newcommand{\FullCNNAverageFashionRobustClean}{88.88}
+\newcommand{\FullCNNAverageFashionRobustCleanSD}{0.23}
+\newcommand{\FullCNNAverageFashionRobustCleanWithSD}{\ensuremath{88.88 \pm 0.23}}
+\newcommand{\FullCNNSubsampleFashion}{87.72}
+\newcommand{\FullCNNSubsampleFashionSD}{0.29}
+\newcommand{\FullCNNSubsampleFashionWithSD}{\ensuremath{87.72 \pm 0.29}}
+\newcommand{\FullCNNSubsampleFashionTestLoss}{0.3533}
+\newcommand{\FullCNNSubsampleFashionTestLossSD}{0.0125}
+\newcommand{\FullCNNSubsampleFashionTestLossWithSD}{\ensuremath{0.3533 \pm 0.0125}}
+\newcommand{\FullCNNSubsampleFashionShiftTwoDrop}{17.83}
+\newcommand{\FullCNNSubsampleFashionShiftTwoDropSD}{1.90}
+\newcommand{\FullCNNSubsampleFashionShiftTwoDropWithSD}{\ensuremath{17.83 \pm 1.90}}
+\newcommand{\FullCNNSubsampleFashionNoiseTwentyDrop}{13.28}
+\newcommand{\FullCNNSubsampleFashionNoiseTwentyDropSD}{4.43}
+\newcommand{\FullCNNSubsampleFashionNoiseTwentyDropWithSD}{\ensuremath{13.28 \pm 4.43}}
+\newcommand{\FullCNNSubsampleFashionRobustClean}{87.10}
+\newcommand{\FullCNNSubsampleFashionRobustCleanSD}{0.40}
+\newcommand{\FullCNNSubsampleFashionRobustCleanWithSD}{\ensuremath{87.10 \pm 0.40}}
+\newcommand{\FullCNNMaxGAPFashion}{84.19}
+\newcommand{\FullCNNMaxGAPFashionSD}{0.49}
+\newcommand{\FullCNNMaxGAPFashionWithSD}{\ensuremath{84.19 \pm 0.49}}
+\newcommand{\FullCNNMaxGAPFashionTestLoss}{0.4339}
+\newcommand{\FullCNNMaxGAPFashionTestLossSD}{0.0077}
+\newcommand{\FullCNNMaxGAPFashionTestLossWithSD}{\ensuremath{0.4339 \pm 0.0077}}
+\newcommand{\FullCNNMaxGAPFashionShiftTwoDrop}{8.81}
+\newcommand{\FullCNNMaxGAPFashionShiftTwoDropSD}{1.06}
+\newcommand{\FullCNNMaxGAPFashionShiftTwoDropWithSD}{\ensuremath{8.81 \pm 1.06}}
+\newcommand{\FullCNNMaxGAPFashionNoiseTwentyDrop}{30.90}
+\newcommand{\FullCNNMaxGAPFashionNoiseTwentyDropSD}{9.80}
+\newcommand{\FullCNNMaxGAPFashionNoiseTwentyDropWithSD}{\ensuremath{30.90 \pm 9.80}}
+\newcommand{\FullCNNMaxGAPFashionRobustClean}{83.50}
+\newcommand{\FullCNNMaxGAPFashionRobustCleanSD}{0.87}
+\newcommand{\FullCNNMaxGAPFashionRobustCleanWithSD}{\ensuremath{83.50 \pm 0.87}}
+\newcommand{\FullCNNNoPoolGAPFashion}{81.59}
+\newcommand{\FullCNNNoPoolGAPFashionSD}{0.42}
+\newcommand{\FullCNNNoPoolGAPFashionWithSD}{\ensuremath{81.59 \pm 0.42}}
+\newcommand{\FullCNNNoPoolGAPFashionTestLoss}{0.5048}
+\newcommand{\FullCNNNoPoolGAPFashionTestLossSD}{0.0107}
+\newcommand{\FullCNNNoPoolGAPFashionTestLossWithSD}{\ensuremath{0.5048 \pm 0.0107}}
+\newcommand{\FullCNNNoPoolGAPFashionShiftTwoDrop}{9.98}
+\newcommand{\FullCNNNoPoolGAPFashionShiftTwoDropSD}{0.67}
+\newcommand{\FullCNNNoPoolGAPFashionShiftTwoDropWithSD}{\ensuremath{9.98 \pm 0.67}}
+\newcommand{\FullCNNNoPoolGAPFashionNoiseTwentyDrop}{28.62}
+\newcommand{\FullCNNNoPoolGAPFashionNoiseTwentyDropSD}{7.62}
+\newcommand{\FullCNNNoPoolGAPFashionNoiseTwentyDropWithSD}{\ensuremath{28.62 \pm 7.62}}
+\newcommand{\FullCNNNoPoolGAPFashionRobustClean}{81.32}
+\newcommand{\FullCNNNoPoolGAPFashionRobustCleanSD}{0.63}
+\newcommand{\FullCNNNoPoolGAPFashionRobustCleanWithSD}{\ensuremath{81.32 \pm 0.63}}
+\newcommand{\FullCleanAccuracyRows}{%
+MLP & \ensuremath{97.31 \pm 0.07} & \ensuremath{87.44 \pm 0.37}\\%
+CNN max & \ensuremath{98.83 \pm 0.13} & \ensuremath{89.14 \pm 0.30}\\%
+CNN average & \ensuremath{98.87 \pm 0.06} & \ensuremath{89.59 \pm 0.12}\\%
+CNN subsample & \ensuremath{98.31 \pm 0.15} & \ensuremath{87.72 \pm 0.29}\\%
+CNN max GAP & \ensuremath{96.92 \pm 0.31} & \ensuremath{84.19 \pm 0.49}\\%
+CNN no pool GAP & \ensuremath{95.36 \pm 0.32} & \ensuremath{81.59 \pm 0.42}\\%
+}
+\newcommand{\FullCleanLossRows}{%
+MLP & \ensuremath{0.0882 \pm 0.0039} & \ensuremath{0.3532 \pm 0.0062}\\%
+CNN max & \ensuremath{0.0380 \pm 0.0046} & \ensuremath{0.3047 \pm 0.0054}\\%
+CNN average & \ensuremath{0.0371 \pm 0.0022} & \ensuremath{0.2952 \pm 0.0063}\\%
+CNN subsample & \ensuremath{0.0578 \pm 0.0079} & \ensuremath{0.3533 \pm 0.0125}\\%
+CNN max GAP & \ensuremath{0.0998 \pm 0.0061} & \ensuremath{0.4339 \pm 0.0077}\\%
+CNN no pool GAP & \ensuremath{0.1529 \pm 0.0178} & \ensuremath{0.5048 \pm 0.0107}\\%
+}
+\newcommand{\FullRobustnessRows}{%
+MNIST & MLP & \ensuremath{20.01 \pm 0.94} & \ensuremath{24.20 \pm 3.64}\\%
+MNIST & CNN max & \ensuremath{6.09 \pm 1.06} & \ensuremath{1.23 \pm 0.43}\\%
+Fashion-MNIST & MLP & \ensuremath{23.19 \pm 1.42} & \ensuremath{15.62 \pm 2.46}\\%
+Fashion-MNIST & CNN max & \ensuremath{10.70 \pm 0.75} & \ensuremath{15.12 \pm 4.21}\\%
+}
+\newcommand{\FullCheckpointRows}{%
+MNIST & MLP & 0 & 13 & 99.06 & 97.26 & 97.30 & 0.0926 & 0.0848 & 10.0\\%
+MNIST & MLP & 1 & 12 & 98.76 & 97.02 & 97.38 & 0.1013 & 0.0871 & 9.1\\%
+MNIST & MLP & 2 & 15 & 99.06 & 97.00 & 97.25 & 0.0949 & 0.0925 & 9.1\\%
+MNIST & CNN max & 0 & 8 & 99.58 & 98.78 & 98.94 & 0.0416 & 0.0330 & 68.0\\%
+MNIST & CNN max & 1 & 12 & 99.78 & 98.66 & 98.86 & 0.0462 & 0.0386 & 68.1\\%
+MNIST & CNN max & 2 & 5 & 99.04 & 98.30 & 98.68 & 0.0572 & 0.0422 & 75.7\\%
+MNIST & CNN average & 0 & 14 & 99.70 & 98.94 & 98.91 & 0.0361 & 0.0357 & 64.3\\%
+MNIST & CNN average & 1 & 13 & 99.48 & 98.48 & 98.81 & 0.0477 & 0.0397 & 55.9\\%
+MNIST & CNN average & 2 & 15 & 99.58 & 98.80 & 98.90 & 0.0413 & 0.0360 & 57.5\\%
+MNIST & CNN subsample & 0 & 8 & 99.22 & 97.90 & 98.26 & 0.0648 & 0.0575 & 54.1\\%
+MNIST & CNN subsample & 1 & 10 & 99.40 & 98.24 & 98.20 & 0.0582 & 0.0659 & 50.9\\%
+MNIST & CNN subsample & 2 & 12 & 99.64 & 98.32 & 98.48 & 0.0601 & 0.0502 & 53.9\\%
+MNIST & CNN max GAP & 0 & 15 & 97.48 & 97.00 & 97.27 & 0.0989 & 0.0929 & 72.2\\%
+MNIST & CNN max GAP & 1 & 15 & 97.10 & 96.52 & 96.83 & 0.1122 & 0.1021 & 68.9\\%
+MNIST & CNN max GAP & 2 & 15 & 96.96 & 96.56 & 96.67 & 0.1105 & 0.1044 & 72.6\\%
+MNIST & CNN no pool GAP & 0 & 14 & 95.96 & 95.06 & 95.65 & 0.1540 & 0.1345 & 99.7\\%
+MNIST & CNN no pool GAP & 1 & 14 & 95.08 & 94.40 & 95.41 & 0.1743 & 0.1543 & 102.6\\%
+MNIST & CNN no pool GAP & 2 & 15 & 94.22 & 94.08 & 95.01 & 0.1913 & 0.1700 & 104.4\\%
+Fashion-MNIST & MLP & 0 & 14 & 91.06 & 88.76 & 87.48 & 0.3234 & 0.3508 & 10.0\\%
+Fashion-MNIST & MLP & 1 & 14 & 90.96 & 88.62 & 87.05 & 0.3190 & 0.3602 & 10.8\\%
+Fashion-MNIST & MLP & 2 & 15 & 91.02 & 88.74 & 87.78 & 0.3146 & 0.3486 & 12.8\\%
+Fashion-MNIST & CNN max & 0 & 14 & 93.50 & 88.86 & 89.49 & 0.3148 & 0.3072 & 75.4\\%
+Fashion-MNIST & CNN max & 1 & 13 & 93.26 & 89.68 & 88.96 & 0.2891 & 0.3085 & 68.2\\%
+Fashion-MNIST & CNN max & 2 & 14 & 93.24 & 89.76 & 88.97 & 0.2838 & 0.2986 & 74.1\\%
+Fashion-MNIST & CNN average & 0 & 14 & 92.44 & 89.62 & 89.52 & 0.2940 & 0.3020 & 61.0\\%
+Fashion-MNIST & CNN average & 1 & 15 & 92.50 & 90.36 & 89.73 & 0.2752 & 0.2896 & 57.2\\%
+Fashion-MNIST & CNN average & 2 & 15 & 91.94 & 89.76 & 89.52 & 0.2872 & 0.2939 & 57.1\\%
+Fashion-MNIST & CNN subsample & 0 & 11 & 91.82 & 88.18 & 87.60 & 0.3365 & 0.3648 & 54.8\\%
+Fashion-MNIST & CNN subsample & 1 & 9 & 91.26 & 88.16 & 88.05 & 0.3326 & 0.3400 & 58.2\\%
+Fashion-MNIST & CNN subsample & 2 & 13 & 91.60 & 88.70 & 87.52 & 0.3354 & 0.3550 & 85.4\\%
+Fashion-MNIST & CNN max GAP & 0 & 15 & 85.42 & 85.46 & 83.99 & 0.4219 & 0.4397 & 75.7\\%
+Fashion-MNIST & CNN max GAP & 1 & 15 & 85.68 & 85.92 & 84.75 & 0.4064 & 0.4251 & 72.9\\%
+Fashion-MNIST & CNN max GAP & 2 & 15 & 85.20 & 85.04 & 83.84 & 0.4160 & 0.4369 & 68.2\\%
+Fashion-MNIST & CNN no pool GAP & 0 & 15 & 81.78 & 83.34 & 81.23 & 0.4825 & 0.5106 & 108.3\\%
+Fashion-MNIST & CNN no pool GAP & 1 & 14 & 82.58 & 83.14 & 81.50 & 0.4856 & 0.5114 & 111.5\\%
+Fashion-MNIST & CNN no pool GAP & 2 & 14 & 83.10 & 83.56 & 82.05 & 0.4653 & 0.4925 & 108.9\\%
+}
+\newcommand{\FullMNISTCheckpointRows}{%
+MLP & 0 & 13 & 99.06 & 97.26 & 97.30 & 0.0926 & 0.0848 & 10.0\\%
+MLP & 1 & 12 & 98.76 & 97.02 & 97.38 & 0.1013 & 0.0871 & 9.1\\%
+MLP & 2 & 15 & 99.06 & 97.00 & 97.25 & 0.0949 & 0.0925 & 9.1\\%
+CNN max & 0 & 8 & 99.58 & 98.78 & 98.94 & 0.0416 & 0.0330 & 68.0\\%
+CNN max & 1 & 12 & 99.78 & 98.66 & 98.86 & 0.0462 & 0.0386 & 68.1\\%
+CNN max & 2 & 5 & 99.04 & 98.30 & 98.68 & 0.0572 & 0.0422 & 75.7\\%
+CNN average & 0 & 14 & 99.70 & 98.94 & 98.91 & 0.0361 & 0.0357 & 64.3\\%
+CNN average & 1 & 13 & 99.48 & 98.48 & 98.81 & 0.0477 & 0.0397 & 55.9\\%
+CNN average & 2 & 15 & 99.58 & 98.80 & 98.90 & 0.0413 & 0.0360 & 57.5\\%
+CNN subsample & 0 & 8 & 99.22 & 97.90 & 98.26 & 0.0648 & 0.0575 & 54.1\\%
+CNN subsample & 1 & 10 & 99.40 & 98.24 & 98.20 & 0.0582 & 0.0659 & 50.9\\%
+CNN subsample & 2 & 12 & 99.64 & 98.32 & 98.48 & 0.0601 & 0.0502 & 53.9\\%
+CNN max GAP & 0 & 15 & 97.48 & 97.00 & 97.27 & 0.0989 & 0.0929 & 72.2\\%
+CNN max GAP & 1 & 15 & 97.10 & 96.52 & 96.83 & 0.1122 & 0.1021 & 68.9\\%
+CNN max GAP & 2 & 15 & 96.96 & 96.56 & 96.67 & 0.1105 & 0.1044 & 72.6\\%
+CNN no pool GAP & 0 & 14 & 95.96 & 95.06 & 95.65 & 0.1540 & 0.1345 & 99.7\\%
+CNN no pool GAP & 1 & 14 & 95.08 & 94.40 & 95.41 & 0.1743 & 0.1543 & 102.6\\%
+CNN no pool GAP & 2 & 15 & 94.22 & 94.08 & 95.01 & 0.1913 & 0.1700 & 104.4\\%
+}
+\newcommand{\FullFashionCheckpointRows}{%
+MLP & 0 & 14 & 91.06 & 88.76 & 87.48 & 0.3234 & 0.3508 & 10.0\\%
+MLP & 1 & 14 & 90.96 & 88.62 & 87.05 & 0.3190 & 0.3602 & 10.8\\%
+MLP & 2 & 15 & 91.02 & 88.74 & 87.78 & 0.3146 & 0.3486 & 12.8\\%
+CNN max & 0 & 14 & 93.50 & 88.86 & 89.49 & 0.3148 & 0.3072 & 75.4\\%
+CNN max & 1 & 13 & 93.26 & 89.68 & 88.96 & 0.2891 & 0.3085 & 68.2\\%
+CNN max & 2 & 14 & 93.24 & 89.76 & 88.97 & 0.2838 & 0.2986 & 74.1\\%
+CNN average & 0 & 14 & 92.44 & 89.62 & 89.52 & 0.2940 & 0.3020 & 61.0\\%
+CNN average & 1 & 15 & 92.50 & 90.36 & 89.73 & 0.2752 & 0.2896 & 57.2\\%
+CNN average & 2 & 15 & 91.94 & 89.76 & 89.52 & 0.2872 & 0.2939 & 57.1\\%
+CNN subsample & 0 & 11 & 91.82 & 88.18 & 87.60 & 0.3365 & 0.3648 & 54.8\\%
+CNN subsample & 1 & 9 & 91.26 & 88.16 & 88.05 & 0.3326 & 0.3400 & 58.2\\%
+CNN subsample & 2 & 13 & 91.60 & 88.70 & 87.52 & 0.3354 & 0.3550 & 85.4\\%
+CNN max GAP & 0 & 15 & 85.42 & 85.46 & 83.99 & 0.4219 & 0.4397 & 75.7\\%
+CNN max GAP & 1 & 15 & 85.68 & 85.92 & 84.75 & 0.4064 & 0.4251 & 72.9\\%
+CNN max GAP & 2 & 15 & 85.20 & 85.04 & 83.84 & 0.4160 & 0.4369 & 68.2\\%
+CNN no pool GAP & 0 & 15 & 81.78 & 83.34 & 81.23 & 0.4825 & 0.5106 & 108.3\\%
+CNN no pool GAP & 1 & 14 & 82.58 & 83.14 & 81.50 & 0.4856 & 0.5114 & 111.5\\%
+CNN no pool GAP & 2 & 14 & 83.10 & 83.56 & 82.05 & 0.4653 & 0.4925 & 108.9\\%
+}
+\newcommand{\FullAllRobustnessRows}{%
+MNIST & MLP & \ensuremath{3.38 \pm 0.17} & \ensuremath{20.01 \pm 0.94} & \ensuremath{0.92 \pm 0.19} & \ensuremath{4.70 \pm 1.64} & \ensuremath{24.20 \pm 3.64}\\%
+MNIST & CNN max & \ensuremath{1.14 \pm 0.18} & \ensuremath{6.09 \pm 1.06} & \ensuremath{0.13 \pm 0.14} & \ensuremath{0.32 \pm 0.16} & \ensuremath{1.23 \pm 0.43}\\%
+MNIST & CNN average & \ensuremath{0.67 \pm 0.10} & \ensuremath{4.70 \pm 0.45} & \ensuremath{-0.02 \pm 0.03} & \ensuremath{-0.05 \pm 0.10} & \ensuremath{0.30 \pm 0.23}\\%
+MNIST & CNN subsample & \ensuremath{1.34 \pm 0.47} & \ensuremath{9.06 \pm 0.59} & \ensuremath{0.08 \pm 0.06} & \ensuremath{0.13 \pm 0.13} & \ensuremath{1.23 \pm 0.33}\\%
+MNIST & CNN max GAP & \ensuremath{0.71 \pm 0.12} & \ensuremath{4.33 \pm 0.62} & \ensuremath{0.57 \pm 0.08} & \ensuremath{5.05 \pm 1.86} & \ensuremath{43.90 \pm 2.85}\\%
+MNIST & CNN no pool GAP & \ensuremath{2.87 \pm 0.70} & \ensuremath{14.17 \pm 1.62} & \ensuremath{3.72 \pm 1.14} & \ensuremath{25.60 \pm 6.42} & \ensuremath{60.22 \pm 8.60}\\%
+Fashion-MNIST & MLP & \ensuremath{7.08 \pm 0.44} & \ensuremath{23.19 \pm 1.42} & \ensuremath{0.82 \pm 0.42} & \ensuremath{3.43 \pm 0.39} & \ensuremath{15.62 \pm 2.46}\\%
+Fashion-MNIST & CNN max & \ensuremath{2.77 \pm 0.46} & \ensuremath{10.70 \pm 0.75} & \ensuremath{0.78 \pm 0.69} & \ensuremath{3.75 \pm 1.75} & \ensuremath{15.12 \pm 4.21}\\%
+Fashion-MNIST & CNN average & \ensuremath{2.28 \pm 0.22} & \ensuremath{10.55 \pm 0.49} & \ensuremath{0.52 \pm 0.15} & \ensuremath{2.27 \pm 0.40} & \ensuremath{9.47 \pm 2.38}\\%
+Fashion-MNIST & CNN subsample & \ensuremath{5.17 \pm 0.53} & \ensuremath{17.83 \pm 1.90} & \ensuremath{0.70 \pm 0.22} & \ensuremath{3.50 \pm 0.88} & \ensuremath{13.28 \pm 4.43}\\%
+Fashion-MNIST & CNN max GAP & \ensuremath{2.74 \pm 0.70} & \ensuremath{8.81 \pm 1.06} & \ensuremath{1.55 \pm 0.05} & \ensuremath{7.03 \pm 1.04} & \ensuremath{30.90 \pm 9.80}\\%
+Fashion-MNIST & CNN no pool GAP & \ensuremath{2.57 \pm 0.52} & \ensuremath{9.98 \pm 0.67} & \ensuremath{1.28 \pm 1.32} & \ensuremath{8.45 \pm 6.03} & \ensuremath{28.62 \pm 7.62}\\%
+}
+\newcommand{\FullMNISTAllRobustnessRows}{%
+MLP & \ensuremath{3.38 \pm 0.17} & \ensuremath{20.01 \pm 0.94} & \ensuremath{0.92 \pm 0.19} & \ensuremath{4.70 \pm 1.64} & \ensuremath{24.20 \pm 3.64}\\%
+CNN max & \ensuremath{1.14 \pm 0.18} & \ensuremath{6.09 \pm 1.06} & \ensuremath{0.13 \pm 0.14} & \ensuremath{0.32 \pm 0.16} & \ensuremath{1.23 \pm 0.43}\\%
+CNN average & \ensuremath{0.67 \pm 0.10} & \ensuremath{4.70 \pm 0.45} & \ensuremath{-0.02 \pm 0.03} & \ensuremath{-0.05 \pm 0.10} & \ensuremath{0.30 \pm 0.23}\\%
+CNN subsample & \ensuremath{1.34 \pm 0.47} & \ensuremath{9.06 \pm 0.59} & \ensuremath{0.08 \pm 0.06} & \ensuremath{0.13 \pm 0.13} & \ensuremath{1.23 \pm 0.33}\\%
+CNN max GAP & \ensuremath{0.71 \pm 0.12} & \ensuremath{4.33 \pm 0.62} & \ensuremath{0.57 \pm 0.08} & \ensuremath{5.05 \pm 1.86} & \ensuremath{43.90 \pm 2.85}\\%
+CNN no pool GAP & \ensuremath{2.87 \pm 0.70} & \ensuremath{14.17 \pm 1.62} & \ensuremath{3.72 \pm 1.14} & \ensuremath{25.60 \pm 6.42} & \ensuremath{60.22 \pm 8.60}\\%
+}
+\newcommand{\FullFashionAllRobustnessRows}{%
+MLP & \ensuremath{7.08 \pm 0.44} & \ensuremath{23.19 \pm 1.42} & \ensuremath{0.82 \pm 0.42} & \ensuremath{3.43 \pm 0.39} & \ensuremath{15.62 \pm 2.46}\\%
+CNN max & \ensuremath{2.77 \pm 0.46} & \ensuremath{10.70 \pm 0.75} & \ensuremath{0.78 \pm 0.69} & \ensuremath{3.75 \pm 1.75} & \ensuremath{15.12 \pm 4.21}\\%
+CNN average & \ensuremath{2.28 \pm 0.22} & \ensuremath{10.55 \pm 0.49} & \ensuremath{0.52 \pm 0.15} & \ensuremath{2.27 \pm 0.40} & \ensuremath{9.47 \pm 2.38}\\%
+CNN subsample & \ensuremath{5.17 \pm 0.53} & \ensuremath{17.83 \pm 1.90} & \ensuremath{0.70 \pm 0.22} & \ensuremath{3.50 \pm 0.88} & \ensuremath{13.28 \pm 4.43}\\%
+CNN max GAP & \ensuremath{2.74 \pm 0.70} & \ensuremath{8.81 \pm 1.06} & \ensuremath{1.55 \pm 0.05} & \ensuremath{7.03 \pm 1.04} & \ensuremath{30.90 \pm 9.80}\\%
+CNN no pool GAP & \ensuremath{2.57 \pm 0.52} & \ensuremath{9.98 \pm 0.67} & \ensuremath{1.28 \pm 1.32} & \ensuremath{8.45 \pm 6.03} & \ensuremath{28.62 \pm 7.62}\\%
+}
+\newcommand{\FullRobustnessSubsetAccuracyRows}{%
+MLP & \ensuremath{97.77 \pm 0.13} & \ensuremath{87.17 \pm 0.65}\\%
+CNN max & \ensuremath{99.12 \pm 0.10} & \ensuremath{88.47 \pm 0.25}\\%
+CNN average & \ensuremath{99.00 \pm 0.15} & \ensuremath{88.88 \pm 0.23}\\%
+CNN subsample & \ensuremath{98.52 \pm 0.06} & \ensuremath{87.10 \pm 0.40}\\%
+CNN max GAP & \ensuremath{97.07 \pm 0.33} & \ensuremath{83.50 \pm 0.87}\\%
+CNN no pool GAP & \ensuremath{95.13 \pm 0.34} & \ensuremath{81.32 \pm 0.63}\\%
+}
+\newcommand{\FullRobustnessLongRows}{%
+MNIST & MLP & Translation & 0 & \ensuremath{0.00 \pm 0.00}\\%
+MNIST & MLP & Translation & 1 & \ensuremath{3.38 \pm 0.17}\\%
+MNIST & MLP & Translation & 2 & \ensuremath{20.01 \pm 0.94}\\%
+MNIST & MLP & Noise & 0.00 & \ensuremath{0.00 \pm 0.00}\\%
+MNIST & MLP & Noise & 0.05 & \ensuremath{0.92 \pm 0.19}\\%
+MNIST & MLP & Noise & 0.10 & \ensuremath{4.70 \pm 1.64}\\%
+MNIST & MLP & Noise & 0.20 & \ensuremath{24.20 \pm 3.64}\\%
+MNIST & CNN max & Translation & 0 & \ensuremath{0.00 \pm 0.00}\\%
+MNIST & CNN max & Translation & 1 & \ensuremath{1.14 \pm 0.18}\\%
+MNIST & CNN max & Translation & 2 & \ensuremath{6.09 \pm 1.06}\\%
+MNIST & CNN max & Noise & 0.00 & \ensuremath{0.00 \pm 0.00}\\%
+MNIST & CNN max & Noise & 0.05 & \ensuremath{0.13 \pm 0.14}\\%
+MNIST & CNN max & Noise & 0.10 & \ensuremath{0.32 \pm 0.16}\\%
+MNIST & CNN max & Noise & 0.20 & \ensuremath{1.23 \pm 0.43}\\%
+MNIST & CNN average & Translation & 0 & \ensuremath{0.00 \pm 0.00}\\%
+MNIST & CNN average & Translation & 1 & \ensuremath{0.67 \pm 0.10}\\%
+MNIST & CNN average & Translation & 2 & \ensuremath{4.70 \pm 0.45}\\%
+MNIST & CNN average & Noise & 0.00 & \ensuremath{0.00 \pm 0.00}\\%
+MNIST & CNN average & Noise & 0.05 & \ensuremath{-0.02 \pm 0.03}\\%
+MNIST & CNN average & Noise & 0.10 & \ensuremath{-0.05 \pm 0.10}\\%
+MNIST & CNN average & Noise & 0.20 & \ensuremath{0.30 \pm 0.23}\\%
+MNIST & CNN subsample & Translation & 0 & \ensuremath{0.00 \pm 0.00}\\%
+MNIST & CNN subsample & Translation & 1 & \ensuremath{1.34 \pm 0.47}\\%
+MNIST & CNN subsample & Translation & 2 & \ensuremath{9.06 \pm 0.59}\\%
+MNIST & CNN subsample & Noise & 0.00 & \ensuremath{0.00 \pm 0.00}\\%
+MNIST & CNN subsample & Noise & 0.05 & \ensuremath{0.08 \pm 0.06}\\%
+MNIST & CNN subsample & Noise & 0.10 & \ensuremath{0.13 \pm 0.13}\\%
+MNIST & CNN subsample & Noise & 0.20 & \ensuremath{1.23 \pm 0.33}\\%
+MNIST & CNN max GAP & Translation & 0 & \ensuremath{0.00 \pm 0.00}\\%
+MNIST & CNN max GAP & Translation & 1 & \ensuremath{0.71 \pm 0.12}\\%
+MNIST & CNN max GAP & Translation & 2 & \ensuremath{4.33 \pm 0.62}\\%
+MNIST & CNN max GAP & Noise & 0.00 & \ensuremath{0.00 \pm 0.00}\\%
+MNIST & CNN max GAP & Noise & 0.05 & \ensuremath{0.57 \pm 0.08}\\%
+MNIST & CNN max GAP & Noise & 0.10 & \ensuremath{5.05 \pm 1.86}\\%
+MNIST & CNN max GAP & Noise & 0.20 & \ensuremath{43.90 \pm 2.85}\\%
+MNIST & CNN no pool GAP & Translation & 0 & \ensuremath{0.00 \pm 0.00}\\%
+MNIST & CNN no pool GAP & Translation & 1 & \ensuremath{2.87 \pm 0.70}\\%
+MNIST & CNN no pool GAP & Translation & 2 & \ensuremath{14.17 \pm 1.62}\\%
+MNIST & CNN no pool GAP & Noise & 0.00 & \ensuremath{0.00 \pm 0.00}\\%
+MNIST & CNN no pool GAP & Noise & 0.05 & \ensuremath{3.72 \pm 1.14}\\%
+MNIST & CNN no pool GAP & Noise & 0.10 & \ensuremath{25.60 \pm 6.42}\\%
+MNIST & CNN no pool GAP & Noise & 0.20 & \ensuremath{60.22 \pm 8.60}\\%
+Fashion-MNIST & MLP & Translation & 0 & \ensuremath{0.00 \pm 0.00}\\%
+Fashion-MNIST & MLP & Translation & 1 & \ensuremath{7.08 \pm 0.44}\\%
+Fashion-MNIST & MLP & Translation & 2 & \ensuremath{23.19 \pm 1.42}\\%
+Fashion-MNIST & MLP & Noise & 0.00 & \ensuremath{0.00 \pm 0.00}\\%
+Fashion-MNIST & MLP & Noise & 0.05 & \ensuremath{0.82 \pm 0.42}\\%
+Fashion-MNIST & MLP & Noise & 0.10 & \ensuremath{3.43 \pm 0.39}\\%
+Fashion-MNIST & MLP & Noise & 0.20 & \ensuremath{15.62 \pm 2.46}\\%
+Fashion-MNIST & CNN max & Translation & 0 & \ensuremath{0.00 \pm 0.00}\\%
+Fashion-MNIST & CNN max & Translation & 1 & \ensuremath{2.77 \pm 0.46}\\%
+Fashion-MNIST & CNN max & Translation & 2 & \ensuremath{10.70 \pm 0.75}\\%
+Fashion-MNIST & CNN max & Noise & 0.00 & \ensuremath{0.00 \pm 0.00}\\%
+Fashion-MNIST & CNN max & Noise & 0.05 & \ensuremath{0.78 \pm 0.69}\\%
+Fashion-MNIST & CNN max & Noise & 0.10 & \ensuremath{3.75 \pm 1.75}\\%
+Fashion-MNIST & CNN max & Noise & 0.20 & \ensuremath{15.12 \pm 4.21}\\%
+Fashion-MNIST & CNN average & Translation & 0 & \ensuremath{0.00 \pm 0.00}\\%
+Fashion-MNIST & CNN average & Translation & 1 & \ensuremath{2.28 \pm 0.22}\\%
+Fashion-MNIST & CNN average & Translation & 2 & \ensuremath{10.55 \pm 0.49}\\%
+Fashion-MNIST & CNN average & Noise & 0.00 & \ensuremath{0.00 \pm 0.00}\\%
+Fashion-MNIST & CNN average & Noise & 0.05 & \ensuremath{0.52 \pm 0.15}\\%
+Fashion-MNIST & CNN average & Noise & 0.10 & \ensuremath{2.27 \pm 0.40}\\%
+Fashion-MNIST & CNN average & Noise & 0.20 & \ensuremath{9.47 \pm 2.38}\\%
+Fashion-MNIST & CNN subsample & Translation & 0 & \ensuremath{0.00 \pm 0.00}\\%
+Fashion-MNIST & CNN subsample & Translation & 1 & \ensuremath{5.17 \pm 0.53}\\%
+Fashion-MNIST & CNN subsample & Translation & 2 & \ensuremath{17.83 \pm 1.90}\\%
+Fashion-MNIST & CNN subsample & Noise & 0.00 & \ensuremath{0.00 \pm 0.00}\\%
+Fashion-MNIST & CNN subsample & Noise & 0.05 & \ensuremath{0.70 \pm 0.22}\\%
+Fashion-MNIST & CNN subsample & Noise & 0.10 & \ensuremath{3.50 \pm 0.88}\\%
+Fashion-MNIST & CNN subsample & Noise & 0.20 & \ensuremath{13.28 \pm 4.43}\\%
+Fashion-MNIST & CNN max GAP & Translation & 0 & \ensuremath{0.00 \pm 0.00}\\%
+Fashion-MNIST & CNN max GAP & Translation & 1 & \ensuremath{2.74 \pm 0.70}\\%
+Fashion-MNIST & CNN max GAP & Translation & 2 & \ensuremath{8.81 \pm 1.06}\\%
+Fashion-MNIST & CNN max GAP & Noise & 0.00 & \ensuremath{0.00 \pm 0.00}\\%
+Fashion-MNIST & CNN max GAP & Noise & 0.05 & \ensuremath{1.55 \pm 0.05}\\%
+Fashion-MNIST & CNN max GAP & Noise & 0.10 & \ensuremath{7.03 \pm 1.04}\\%
+Fashion-MNIST & CNN max GAP & Noise & 0.20 & \ensuremath{30.90 \pm 9.80}\\%
+Fashion-MNIST & CNN no pool GAP & Translation & 0 & \ensuremath{0.00 \pm 0.00}\\%
+Fashion-MNIST & CNN no pool GAP & Translation & 1 & \ensuremath{2.57 \pm 0.52}\\%
+Fashion-MNIST & CNN no pool GAP & Translation & 2 & \ensuremath{9.98 \pm 0.67}\\%
+Fashion-MNIST & CNN no pool GAP & Noise & 0.00 & \ensuremath{0.00 \pm 0.00}\\%
+Fashion-MNIST & CNN no pool GAP & Noise & 0.05 & \ensuremath{1.28 \pm 1.32}\\%
+Fashion-MNIST & CNN no pool GAP & Noise & 0.10 & \ensuremath{8.45 \pm 6.03}\\%
+Fashion-MNIST & CNN no pool GAP & Noise & 0.20 & \ensuremath{28.62 \pm 7.62}\\%
+}
+\newcommand{\FullPairedComparisonRows}{%
+MNIST & CNN max minus MLP & \ensuremath{+1.52 \pm 0.11}\\%
+MNIST & CNN max minus CNN average & \ensuremath{-0.05 \pm 0.15}\\%
+MNIST & CNN max minus CNN subsample & \ensuremath{+0.51 \pm 0.27}\\%
+MNIST & CNN max GAP minus CNN no pool GAP & \ensuremath{+1.57 \pm 0.13}\\%
+Fashion-MNIST & CNN max minus MLP & \ensuremath{+1.70 \pm 0.45}\\%
+Fashion-MNIST & CNN max minus CNN average & \ensuremath{-0.45 \pm 0.38}\\%
+Fashion-MNIST & CNN max minus CNN subsample & \ensuremath{+1.42 \pm 0.49}\\%
+Fashion-MNIST & CNN max GAP minus CNN no pool GAP & \ensuremath{+2.60 \pm 0.74}\\%
+}

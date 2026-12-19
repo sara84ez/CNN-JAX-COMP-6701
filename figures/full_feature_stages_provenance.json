@@ -1,0 +1,1776 @@
+{
+  "configuration_id": "37ddbf694e",
+  "run_started_utc": "20261219T064553867690Z",
+  "method": "Unchanged RGB crops of saved activation plots; no recoloring or activation recomputation.",
+  "example_selection": "First of three validation indices selected with NumPy seed 3162, without inspecting predictions.",
+  "channel_selection": "Fixed channels 3 for conv1/pool1 and 2 for conv2/pool2, selected before viewing FULL visualizations; illustrative rather than representative.",
+  "scaling": "Original scales are shared across channels within each image/layer, not across different images or layers.",
+  "appendix_method": "The same selected example is rearranged into four readable rows of input plus channels 0 through 5. Filter figures use all six initial and six trained first-layer panels. All panels are unchanged RGB crops; labels are redrawn at the final 5.5-inch page width.",
+  "source_preservation": "Original PNGs and their original titles remain unmodified in the source evidence directory.",
+  "records": [
+    {
+      "dataset": "mnist",
+      "validation_position_zero_based": 1158,
+      "selected_validation_positions": [
+        1158,
+        380,
+        76
+      ],
+      "official_training_index_zero_based": 29865,
+      "training_seed": 0,
+      "selected_epoch": 8,
+      "checkpoint_sha256": "ebc6c34a3b0753f0988f12355eba72a33f5fe420e8a8954bf72ca3b54b0d694a",
+      "source_plot": "mnist_feature_maps_1158.png",
+      "source_plot_sha256": "4ae9b431e229b6893fc8cf5b18dd6e9b2e8f7a6417d83c67101e2b1325bc017b",
+      "panels": [
+        {
+          "stage": "input",
+          "channel_zero_based": null,
+          "spatial_shape": [
+            28,
+            28
+          ],
+          "source_row": 0,
+          "source_column": 0,
+          "crop_box": [
+            11,
+            64,
+            159,
+            211
+          ],
+          "crop_rgb_sha256": "3f8134edc4d20711111f71077b11a6b7768da5afaa28d246668eb3076db3725a"
+        },
+        {
+          "stage": "conv1_relu",
+          "channel_zero_based": 3,
+          "spatial_shape": [
+            24,
+            24
+          ],
+          "source_row": 0,
+          "source_column": 4,
+          "crop_box": [
+            756,
+            64,
+            904,
+            211
+          ],
+          "crop_rgb_sha256": "e7320073510c4019653fb5bedc0df8941220334a7691e80b77186ebc0e89a004"
+        },
+        {
+          "stage": "pool1",
+          "channel_zero_based": 3,
+          "spatial_shape": [
+            12,
+            12
+          ],
+          "source_row": 1,
+          "source_column": 4,
+          "crop_box": [
+            756,
+            243,
+            904,
+            391
+          ],
+          "crop_rgb_sha256": "033f3606561cd3392c9f9927dfb74297cbb8f14ae059d9626e1a83b078db5f99"
+        },
+        {
+          "stage": "conv2_relu",
+          "channel_zero_based": 2,
+          "spatial_shape": [
+            8,
+            8
+          ],
+          "source_row": 2,
+          "source_column": 3,
+          "crop_box": [
+            570,
+            422,
+            718,
+            570
+          ],
+          "crop_rgb_sha256": "ca0a6491f14711b416b12ae8857c23b9866367cd1bc7835c9816cc8a997459a1"
+        },
+        {
+          "stage": "pool2",
+          "channel_zero_based": 2,
+          "spatial_shape": [
+            4,
+            4
+          ],
+          "source_row": 3,
+          "source_column": 3,
+          "crop_box": [
+            570,
+            601,
+            718,
+            749
+          ],
+          "crop_rgb_sha256": "2e888c6e6dc43f045475ba6f490fc6d2277f10db7d7c49c72decd3029a438cf7"
+        }
+      ],
+      "appendix_feature_maps": {
+        "files": [
+          "mnist_full_feature_maps.pdf",
+          "mnist_full_feature_maps.png"
+        ],
+        "figure_width_inches": 5.5,
+        "figure_height_inches": 3.0,
+        "label_size_points": 8,
+        "title_size_points": 9,
+        "layout": "Four rows of seven panels: repeated input followed by channels 0 through 5.",
+        "displayed_channels_note": "The original plots show all six conv1/pool1 channels and the first six of sixteen conv2/pool2 channels.",
+        "prediction_labels": "True labels and predictions are not restated; the unmodified source PNG retains its original title.",
+        "panels": [
+          {
+            "stage": "input",
+            "row_stage": "conv1_relu",
+            "channel_zero_based": null,
+            "spatial_shape": [
+              28,
+              28
+            ],
+            "source_row": 0,
+            "source_column": 0,
+            "crop_box": [
+              11,
+              64,
+              159,
+              211
+            ],
+            "crop_rgb_sha256": "3f8134edc4d20711111f71077b11a6b7768da5afaa28d246668eb3076db3725a",
+            "source_layer_channels": 1
+          },
+          {
+            "stage": "conv1_relu",
+            "row_stage": "conv1_relu",
+            "channel_zero_based": 0,
+            "spatial_shape": [
+              24,
+              24
+            ],
+            "source_row": 0,
+            "source_column": 1,
+            "crop_box": [
+              197,
+              64,
+              345,
+              211
+            ],
+            "crop_rgb_sha256": "9da8ff1febbb1aa002b97a10b2d84c1c71ab35d30a8698d0d8029f66864ab0f7",
+            "source_layer_channels": 6
+          },
+          {
+            "stage": "conv1_relu",
+            "row_stage": "conv1_relu",
+            "channel_zero_based": 1,
+            "spatial_shape": [
+              24,
+              24
+            ],
+            "source_row": 0,
+            "source_column": 2,
+            "crop_box": [
+              383,
+              64,
+              531,
+              211
+            ],
+            "crop_rgb_sha256": "6bea803a5e41b281995d5925c29485d13d115bdee560104b1c480584c256c9a1",
+            "source_layer_channels": 6
+          },
+          {
+            "stage": "conv1_relu",
+            "row_stage": "conv1_relu",
+            "channel_zero_based": 2,
+            "spatial_shape": [
+              24,
+              24
+            ],
+            "source_row": 0,
+            "source_column": 3,
+            "crop_box": [
+              570,
+              64,
+              718,
+              211
+            ],
+            "crop_rgb_sha256": "f878ddc331869f3bc813285d8b009ac7159db633b92e2ac04cc83548ad6c649d",
+            "source_layer_channels": 6
+          },
+          {
+            "stage": "conv1_relu",
+            "row_stage": "conv1_relu",
+            "channel_zero_based": 3,
+            "spatial_shape": [
+              24,
+              24
+            ],
+            "source_row": 0,
+            "source_column": 4,
+            "crop_box": [
+              756,
+              64,
+              904,
+              211
+            ],
+            "crop_rgb_sha256": "e7320073510c4019653fb5bedc0df8941220334a7691e80b77186ebc0e89a004",
+            "source_layer_channels": 6
+          },
+          {
+            "stage": "conv1_relu",
+            "row_stage": "conv1_relu",
+            "channel_zero_based": 4,
+            "spatial_shape": [
+              24,
+              24
+            ],
+            "source_row": 0,
+            "source_column": 5,
+            "crop_box": [
+              942,
+              64,
+              1090,
+              211
+            ],
+            "crop_rgb_sha256": "9e06157cd7c63537a1b213caf3d518899ec9a3b50d79451f23e419f99ca5c2ac",
+            "source_layer_channels": 6
+          },
+          {
+            "stage": "conv1_relu",
+            "row_stage": "conv1_relu",
+            "channel_zero_based": 5,
+            "spatial_shape": [
+              24,
+              24
+            ],
+            "source_row": 0,
+            "source_column": 6,
+            "crop_box": [
+              1128,
+              64,
+              1276,
+              211
+            ],
+            "crop_rgb_sha256": "2cc58d500dee6bc0907b0eea94a325ff67048aabeddc7ea3b736e22067816a86",
+            "source_layer_channels": 6
+          },
+          {
+            "stage": "input",
+            "row_stage": "pool1",
+            "channel_zero_based": null,
+            "spatial_shape": [
+              28,
+              28
+            ],
+            "source_row": 1,
+            "source_column": 0,
+            "crop_box": [
+              11,
+              243,
+              159,
+              391
+            ],
+            "crop_rgb_sha256": "4932fcb7e54a99681d14a17dcd0893e16505c8677cfc407f5fab17095e533824",
+            "source_layer_channels": 1
+          },
+          {
+            "stage": "pool1",
+            "row_stage": "pool1",
+            "channel_zero_based": 0,
+            "spatial_shape": [
+              12,
+              12
+            ],
+            "source_row": 1,
+            "source_column": 1,
+            "crop_box": [
+              197,
+              243,
+              345,
+              391
+            ],
+            "crop_rgb_sha256": "178881876155cecb47e6d3181cbf8a945679ee58396dc3e10be049eb9a9ae12d",
+            "source_layer_channels": 6
+          },
+          {
+            "stage": "pool1",
+            "row_stage": "pool1",
+            "channel_zero_based": 1,
+            "spatial_shape": [
+              12,
+              12
+            ],
+            "source_row": 1,
+            "source_column": 2,
+            "crop_box": [
+              383,
+              243,
+              531,
+              391
+            ],
+            "crop_rgb_sha256": "23fd0cebae0c9a99fabc9e5e6e9d7294ab4bd7452810b8d648969a5c3ca96ef8",
+            "source_layer_channels": 6
+          },
+          {
+            "stage": "pool1",
+            "row_stage": "pool1",
+            "channel_zero_based": 2,
+            "spatial_shape": [
+              12,
+              12
+            ],
+            "source_row": 1,
+            "source_column": 3,
+            "crop_box": [
+              570,
+              243,
+              718,
+              391
+            ],
+            "crop_rgb_sha256": "599200c41657368ed95f576ca8499d6260a604279a1e27a0c85f391b3ba2e821",
+            "source_layer_channels": 6
+          },
+          {
+            "stage": "pool1",
+            "row_stage": "pool1",
+            "channel_zero_based": 3,
+            "spatial_shape": [
+              12,
+              12
+            ],
+            "source_row": 1,
+            "source_column": 4,
+            "crop_box": [
+              756,
+              243,
+              904,
+              391
+            ],
+            "crop_rgb_sha256": "033f3606561cd3392c9f9927dfb74297cbb8f14ae059d9626e1a83b078db5f99",
+            "source_layer_channels": 6
+          },
+          {
+            "stage": "pool1",
+            "row_stage": "pool1",
+            "channel_zero_based": 4,
+            "spatial_shape": [
+              12,
+              12
+            ],
+            "source_row": 1,
+            "source_column": 5,
+            "crop_box": [
+              942,
+              243,
+              1090,
+              391
+            ],
+            "crop_rgb_sha256": "abd0ddda5ce8b02653cc01c758781a4f611a8b7139981c54be388eb0d585adc0",
+            "source_layer_channels": 6
+          },
+          {
+            "stage": "pool1",
+            "row_stage": "pool1",
+            "channel_zero_based": 5,
+            "spatial_shape": [
+              12,
+              12
+            ],
+            "source_row": 1,
+            "source_column": 6,
+            "crop_box": [
+              1128,
+              243,
+              1276,
+              391
+            ],
+            "crop_rgb_sha256": "3594430f5bd1b45fbe176b53c7ceb243851d1b9d3a1afc860d26cd0611aa2d24",
+            "source_layer_channels": 6
+          },
+          {
+            "stage": "input",
+            "row_stage": "conv2_relu",
+            "channel_zero_based": null,
+            "spatial_shape": [
+              28,
+              28
+            ],
+            "source_row": 2,
+            "source_column": 0,
+            "crop_box": [
+              11,
+              422,
+              159,
+              570
+            ],
+            "crop_rgb_sha256": "4932fcb7e54a99681d14a17dcd0893e16505c8677cfc407f5fab17095e533824",
+            "source_layer_channels": 1
+          },
+          {
+            "stage": "conv2_relu",
+            "row_stage": "conv2_relu",
+            "channel_zero_based": 0,
+            "spatial_shape": [
+              8,
+              8
+            ],
+            "source_row": 2,
+            "source_column": 1,
+            "crop_box": [
+              197,
+              422,
+              345,
+              570
+            ],
+            "crop_rgb_sha256": "36e1e71209c6821ed3c962b1fe0c08eb75185c191286f3c15cb80ea7bd3fb838",
+            "source_layer_channels": 16
+          },
+          {
+            "stage": "conv2_relu",
+            "row_stage": "conv2_relu",
+            "channel_zero_based": 1,
+            "spatial_shape": [
+              8,
+              8
+            ],
+            "source_row": 2,
+            "source_column": 2,
+            "crop_box": [
+              383,
+              422,
+              531,
+              570
+            ],
+            "crop_rgb_sha256": "9d66f13e88f20b921e6aeda068fb91f9a0be55886186d0028bdb7004fad6eba8",
+            "source_layer_channels": 16
+          },
+          {
+            "stage": "conv2_relu",
+            "row_stage": "conv2_relu",
+            "channel_zero_based": 2,
+            "spatial_shape": [
+              8,
+              8
+            ],
+            "source_row": 2,
+            "source_column": 3,
+            "crop_box": [
+              570,
+              422,
+              718,
+              570
+            ],
+            "crop_rgb_sha256": "ca0a6491f14711b416b12ae8857c23b9866367cd1bc7835c9816cc8a997459a1",
+            "source_layer_channels": 16
+          },
+          {
+            "stage": "conv2_relu",
+            "row_stage": "conv2_relu",
+            "channel_zero_based": 3,
+            "spatial_shape": [
+              8,
+              8
+            ],
+            "source_row": 2,
+            "source_column": 4,
+            "crop_box": [
+              756,
+              422,
+              904,
+              570
+            ],
+            "crop_rgb_sha256": "331da507c6e2f4ba5ded01793f18d5c2821a832b79f87892c643424b18a5dfd3",
+            "source_layer_channels": 16
+          },
+          {
+            "stage": "conv2_relu",
+            "row_stage": "conv2_relu",
+            "channel_zero_based": 4,
+            "spatial_shape": [
+              8,
+              8
+            ],
+            "source_row": 2,
+            "source_column": 5,
+            "crop_box": [
+              942,
+              422,
+              1090,
+              570
+            ],
+            "crop_rgb_sha256": "334b21dcdde5a37b86a18ceceb426d9744b727f559640f19f759ac8a38cb70b3",
+            "source_layer_channels": 16
+          },
+          {
+            "stage": "conv2_relu",
+            "row_stage": "conv2_relu",
+            "channel_zero_based": 5,
+            "spatial_shape": [
+              8,
+              8
+            ],
+            "source_row": 2,
+            "source_column": 6,
+            "crop_box": [
+              1128,
+              422,
+              1276,
+              570
+            ],
+            "crop_rgb_sha256": "488ffb623c6253acf426102cf1c9adea69fe7aa78ae354f71df6d39e549b45f9",
+            "source_layer_channels": 16
+          },
+          {
+            "stage": "input",
+            "row_stage": "pool2",
+            "channel_zero_based": null,
+            "spatial_shape": [
+              28,
+              28
+            ],
+            "source_row": 3,
+            "source_column": 0,
+            "crop_box": [
+              11,
+              601,
+              159,
+              749
+            ],
+            "crop_rgb_sha256": "4932fcb7e54a99681d14a17dcd0893e16505c8677cfc407f5fab17095e533824",
+            "source_layer_channels": 1
+          },
+          {
+            "stage": "pool2",
+            "row_stage": "pool2",
+            "channel_zero_based": 0,
+            "spatial_shape": [
+              4,
+              4
+            ],
+            "source_row": 3,
+            "source_column": 1,
+            "crop_box": [
+              197,
+              601,
+              345,
+              749
+            ],
+            "crop_rgb_sha256": "b70ead209209122e8ab9209db74e19b4fdc0a589ed819e41b0427017d0fb7f2a",
+            "source_layer_channels": 16
+          },
+          {
+            "stage": "pool2",
+            "row_stage": "pool2",
+            "channel_zero_based": 1,
+            "spatial_shape": [
+              4,
+              4
+            ],
+            "source_row": 3,
+            "source_column": 2,
+            "crop_box": [
+              383,
+              601,
+              531,
+              749
+            ],
+            "crop_rgb_sha256": "1405c0cdbd65520fdae62366ad217bf07662b7d1c9eaff36593900eb9a6bf1ba",
+            "source_layer_channels": 16
+          },
+          {
+            "stage": "pool2",
+            "row_stage": "pool2",
+            "channel_zero_based": 2,
+            "spatial_shape": [
+              4,
+              4
+            ],
+            "source_row": 3,
+            "source_column": 3,
+            "crop_box": [
+              570,
+              601,
+              718,
+              749
+            ],
+            "crop_rgb_sha256": "2e888c6e6dc43f045475ba6f490fc6d2277f10db7d7c49c72decd3029a438cf7",
+            "source_layer_channels": 16
+          },
+          {
+            "stage": "pool2",
+            "row_stage": "pool2",
+            "channel_zero_based": 3,
+            "spatial_shape": [
+              4,
+              4
+            ],
+            "source_row": 3,
+            "source_column": 4,
+            "crop_box": [
+              756,
+              601,
+              904,
+              749
+            ],
+            "crop_rgb_sha256": "d27dc3d3a4c4098e31e3b40cf9b4d6fff8e02eb92e5c936c6ef56a9023504a38",
+            "source_layer_channels": 16
+          },
+          {
+            "stage": "pool2",
+            "row_stage": "pool2",
+            "channel_zero_based": 4,
+            "spatial_shape": [
+              4,
+              4
+            ],
+            "source_row": 3,
+            "source_column": 5,
+            "crop_box": [
+              942,
+              601,
+              1090,
+              749
+            ],
+            "crop_rgb_sha256": "374ab61faea601daf7f227aeb5ffaa640a7b17a038250379df6328a5b6092375",
+            "source_layer_channels": 16
+          },
+          {
+            "stage": "pool2",
+            "row_stage": "pool2",
+            "channel_zero_based": 5,
+            "spatial_shape": [
+              4,
+              4
+            ],
+            "source_row": 3,
+            "source_column": 6,
+            "crop_box": [
+              1128,
+              601,
+              1276,
+              749
+            ],
+            "crop_rgb_sha256": "36aa057c9f26087a71befacb9e82940ba3db8c9f9556f15e5666d3fed45e543f",
+            "source_layer_channels": 16
+          }
+        ]
+      },
+      "appendix_filters": {
+        "files": [
+          "mnist_full_filters.pdf",
+          "mnist_full_filters.png"
+        ],
+        "figure_width_inches": 5.5,
+        "figure_height_inches": 2.2,
+        "label_size_points": 8,
+        "title_size_points": 9,
+        "source_plot": "mnist_filters.png",
+        "source_plot_sha256": "ba3aea05fbe4fea8f57567435f3f4477303a54f1a0ba6d3032e7271b379c8ef3",
+        "layout": "Six initial filters above the same six channels at the validation-selected checkpoint.",
+        "crop_boundary_detection": "Colored plot regions are identified by RGB channel range above 10 and row occupancy above one third of the source width. Any final border row contaminated by overprinted dark source-title text is excluded; the check permits at most three border rows, not interior cropping. Cropped RGB pixels and all 5-by-5 cell values are unchanged.",
+        "scaling": "The saved plot uses coolwarm with one symmetric limit equal to the maximum absolute weight across all initial and trained first-layer filters for this dataset. RGB crops preserve that scale.",
+        "panels": [
+          {
+            "state": "initial",
+            "channel_zero_based": 0,
+            "spatial_shape": [
+              5,
+              5
+            ],
+            "input_channel_zero_based": 0,
+            "source_row": 0,
+            "source_column": 0,
+            "crop_box": [
+              11,
+              67,
+              176,
+              231
+            ],
+            "crop_rgb_sha256": "2492a410fa1c2fc49731cbe171fa1d8c6d25029134b02befa7e4d6505b9d5c94"
+          },
+          {
+            "state": "initial",
+            "channel_zero_based": 1,
+            "spatial_shape": [
+              5,
+              5
+            ],
+            "input_channel_zero_based": 0,
+            "source_row": 0,
+            "source_column": 1,
+            "crop_box": [
+              192,
+              67,
+              357,
+              231
+            ],
+            "crop_rgb_sha256": "0e8f38a74483dbbf3ae6a0bfbc7ee27711fc22a697cba56eaa3d3b81504214ac"
+          },
+          {
+            "state": "initial",
+            "channel_zero_based": 2,
+            "spatial_shape": [
+              5,
+              5
+            ],
+            "input_channel_zero_based": 0,
+            "source_row": 0,
+            "source_column": 2,
+            "crop_box": [
+              372,
+              67,
+              537,
+              231
+            ],
+            "crop_rgb_sha256": "b51362d62d1944d673400f1bb0f6847ae88550aafd1c537da03020b67a334028"
+          },
+          {
+            "state": "initial",
+            "channel_zero_based": 3,
+            "spatial_shape": [
+              5,
+              5
+            ],
+            "input_channel_zero_based": 0,
+            "source_row": 0,
+            "source_column": 3,
+            "crop_box": [
+              553,
+              67,
+              718,
+              231
+            ],
+            "crop_rgb_sha256": "e26b14ab939978ac3a9959df0f2a4d5744dfc758d3fa554a64c7e6d40b02178a"
+          },
+          {
+            "state": "initial",
+            "channel_zero_based": 4,
+            "spatial_shape": [
+              5,
+              5
+            ],
+            "input_channel_zero_based": 0,
+            "source_row": 0,
+            "source_column": 4,
+            "crop_box": [
+              733,
+              67,
+              898,
+              231
+            ],
+            "crop_rgb_sha256": "0d9bfbf9045435bb981ff564d3f97ae57a14944e66ec4a4ea7fb42107039f1c7"
+          },
+          {
+            "state": "initial",
+            "channel_zero_based": 5,
+            "spatial_shape": [
+              5,
+              5
+            ],
+            "input_channel_zero_based": 0,
+            "source_row": 0,
+            "source_column": 5,
+            "crop_box": [
+              914,
+              67,
+              1079,
+              231
+            ],
+            "crop_rgb_sha256": "6f612c7a9246ee9655041942d7c82f2064abfdcccc634b7012daa74f3428702e"
+          },
+          {
+            "state": "trained",
+            "channel_zero_based": 0,
+            "spatial_shape": [
+              5,
+              5
+            ],
+            "input_channel_zero_based": 0,
+            "source_row": 1,
+            "source_column": 0,
+            "crop_box": [
+              11,
+              254,
+              176,
+              418
+            ],
+            "crop_rgb_sha256": "e66fd537c036fe9c607b5fa3e13fae96a50d225430cd770769c389d0a05b52a1"
+          },
+          {
+            "state": "trained",
+            "channel_zero_based": 1,
+            "spatial_shape": [
+              5,
+              5
+            ],
+            "input_channel_zero_based": 0,
+            "source_row": 1,
+            "source_column": 1,
+            "crop_box": [
+              192,
+              254,
+              357,
+              418
+            ],
+            "crop_rgb_sha256": "c5e6461f895bd45ef2f1fbf82eb61324217d9aec111f664b2b8e945b19dc21f8"
+          },
+          {
+            "state": "trained",
+            "channel_zero_based": 2,
+            "spatial_shape": [
+              5,
+              5
+            ],
+            "input_channel_zero_based": 0,
+            "source_row": 1,
+            "source_column": 2,
+            "crop_box": [
+              372,
+              254,
+              537,
+              418
+            ],
+            "crop_rgb_sha256": "b4f4eca3802922ce057fe5e0cbfdaff9cee2eacf3209b4191b7bb14eabffcca3"
+          },
+          {
+            "state": "trained",
+            "channel_zero_based": 3,
+            "spatial_shape": [
+              5,
+              5
+            ],
+            "input_channel_zero_based": 0,
+            "source_row": 1,
+            "source_column": 3,
+            "crop_box": [
+              553,
+              254,
+              718,
+              418
+            ],
+            "crop_rgb_sha256": "7683a7774d478593850923dcc79e0df97893454034f6595f906e51675d3acd93"
+          },
+          {
+            "state": "trained",
+            "channel_zero_based": 4,
+            "spatial_shape": [
+              5,
+              5
+            ],
+            "input_channel_zero_based": 0,
+            "source_row": 1,
+            "source_column": 4,
+            "crop_box": [
+              733,
+              254,
+              898,
+              418
+            ],
+            "crop_rgb_sha256": "b7a4f14faf4f18b787ee0a920884d53479461dfebf7adc6b8bf55bd9b36eaef9"
+          },
+          {
+            "state": "trained",
+            "channel_zero_based": 5,
+            "spatial_shape": [
+              5,
+              5
+            ],
+            "input_channel_zero_based": 0,
+            "source_row": 1,
+            "source_column": 5,
+            "crop_box": [
+              914,
+              254,
+              1079,
+              418
+            ],
+            "crop_rgb_sha256": "aa2373f2d41bb3de87f67bb1df5665474b9d038727eb1aed9a841315b3723965"
+          }
+        ]
+      }
+    },
+    {
+      "dataset": "fashion_mnist",
+      "validation_position_zero_based": 1158,
+      "selected_validation_positions": [
+        1158,
+        380,
+        76
+      ],
+      "official_training_index_zero_based": 6182,
+      "training_seed": 0,
+      "selected_epoch": 14,
+      "checkpoint_sha256": "93658725933b86ea5216cb06db3a6e9569ce61ef347b1d4b8253d6e87880b884",
+      "source_plot": "fashion_mnist_feature_maps_1158.png",
+      "source_plot_sha256": "c10490dcc920bc232b99f7dd8e41467b6bb0149223ec1d20bd3ed7dca49d3fbc",
+      "panels": [
+        {
+          "stage": "input",
+          "channel_zero_based": null,
+          "spatial_shape": [
+            28,
+            28
+          ],
+          "source_row": 0,
+          "source_column": 0,
+          "crop_box": [
+            11,
+            64,
+            159,
+            211
+          ],
+          "crop_rgb_sha256": "c8a6add26b94564ddeba1f622834fed7829e7a84cd354aa45b85e68a9890fff4"
+        },
+        {
+          "stage": "conv1_relu",
+          "channel_zero_based": 3,
+          "spatial_shape": [
+            24,
+            24
+          ],
+          "source_row": 0,
+          "source_column": 4,
+          "crop_box": [
+            756,
+            64,
+            904,
+            211
+          ],
+          "crop_rgb_sha256": "5f71d50ff8107641fdc36a8c46f3635a12c0a4f7906f78b9e8e0aa3134ba95a9"
+        },
+        {
+          "stage": "pool1",
+          "channel_zero_based": 3,
+          "spatial_shape": [
+            12,
+            12
+          ],
+          "source_row": 1,
+          "source_column": 4,
+          "crop_box": [
+            756,
+            243,
+            904,
+            391
+          ],
+          "crop_rgb_sha256": "91c3f72579fb0c26175845b8688a45de5fc14d22d291a8ae0fa25d3f26f59401"
+        },
+        {
+          "stage": "conv2_relu",
+          "channel_zero_based": 2,
+          "spatial_shape": [
+            8,
+            8
+          ],
+          "source_row": 2,
+          "source_column": 3,
+          "crop_box": [
+            570,
+            422,
+            718,
+            570
+          ],
+          "crop_rgb_sha256": "5296fdc36dc2c795163a5b5d7d860f503a1b72f2fd148a89b98f9b6d116d9f7c"
+        },
+        {
+          "stage": "pool2",
+          "channel_zero_based": 2,
+          "spatial_shape": [
+            4,
+            4
+          ],
+          "source_row": 3,
+          "source_column": 3,
+          "crop_box": [
+            570,
+            601,
+            718,
+            749
+          ],
+          "crop_rgb_sha256": "730669641d13a95372c97d00babfb4e678b888baa704b5fd94af17719bd31ec3"
+        }
+      ],
+      "appendix_feature_maps": {
+        "files": [
+          "fashion_mnist_full_feature_maps.pdf",
+          "fashion_mnist_full_feature_maps.png"
+        ],
+        "figure_width_inches": 5.5,
+        "figure_height_inches": 3.0,
+        "label_size_points": 8,
+        "title_size_points": 9,
+        "layout": "Four rows of seven panels: repeated input followed by channels 0 through 5.",
+        "displayed_channels_note": "The original plots show all six conv1/pool1 channels and the first six of sixteen conv2/pool2 channels.",
+        "prediction_labels": "True labels and predictions are not restated; the unmodified source PNG retains its original title.",
+        "panels": [
+          {
+            "stage": "input",
+            "row_stage": "conv1_relu",
+            "channel_zero_based": null,
+            "spatial_shape": [
+              28,
+              28
+            ],
+            "source_row": 0,
+            "source_column": 0,
+            "crop_box": [
+              11,
+              64,
+              159,
+              211
+            ],
+            "crop_rgb_sha256": "c8a6add26b94564ddeba1f622834fed7829e7a84cd354aa45b85e68a9890fff4",
+            "source_layer_channels": 1
+          },
+          {
+            "stage": "conv1_relu",
+            "row_stage": "conv1_relu",
+            "channel_zero_based": 0,
+            "spatial_shape": [
+              24,
+              24
+            ],
+            "source_row": 0,
+            "source_column": 1,
+            "crop_box": [
+              197,
+              64,
+              345,
+              211
+            ],
+            "crop_rgb_sha256": "44d520fa8f56aecc3344bebef6db47749d60d650ecb09df57ddcf639cce4e197",
+            "source_layer_channels": 6
+          },
+          {
+            "stage": "conv1_relu",
+            "row_stage": "conv1_relu",
+            "channel_zero_based": 1,
+            "spatial_shape": [
+              24,
+              24
+            ],
+            "source_row": 0,
+            "source_column": 2,
+            "crop_box": [
+              383,
+              64,
+              531,
+              211
+            ],
+            "crop_rgb_sha256": "0786caad17869e05f0ff6c7ce5eb7f96bd1484e81bdca27e77cc6155765f97b9",
+            "source_layer_channels": 6
+          },
+          {
+            "stage": "conv1_relu",
+            "row_stage": "conv1_relu",
+            "channel_zero_based": 2,
+            "spatial_shape": [
+              24,
+              24
+            ],
+            "source_row": 0,
+            "source_column": 3,
+            "crop_box": [
+              570,
+              64,
+              718,
+              211
+            ],
+            "crop_rgb_sha256": "5283d46c02374a64b94b5e8f5995cca4ecb6b24739cb108557a0eef71abaf9a1",
+            "source_layer_channels": 6
+          },
+          {
+            "stage": "conv1_relu",
+            "row_stage": "conv1_relu",
+            "channel_zero_based": 3,
+            "spatial_shape": [
+              24,
+              24
+            ],
+            "source_row": 0,
+            "source_column": 4,
+            "crop_box": [
+              756,
+              64,
+              904,
+              211
+            ],
+            "crop_rgb_sha256": "5f71d50ff8107641fdc36a8c46f3635a12c0a4f7906f78b9e8e0aa3134ba95a9",
+            "source_layer_channels": 6
+          },
+          {
+            "stage": "conv1_relu",
+            "row_stage": "conv1_relu",
+            "channel_zero_based": 4,
+            "spatial_shape": [
+              24,
+              24
+            ],
+            "source_row": 0,
+            "source_column": 5,
+            "crop_box": [
+              942,
+              64,
+              1090,
+              211
+            ],
+            "crop_rgb_sha256": "32c92c906132d57ab0e138e9adb37022f106f2512686cbdbc8bc908a5d3cf045",
+            "source_layer_channels": 6
+          },
+          {
+            "stage": "conv1_relu",
+            "row_stage": "conv1_relu",
+            "channel_zero_based": 5,
+            "spatial_shape": [
+              24,
+              24
+            ],
+            "source_row": 0,
+            "source_column": 6,
+            "crop_box": [
+              1128,
+              64,
+              1276,
+              211
+            ],
+            "crop_rgb_sha256": "dffa64e4a94c57530623c88c4147628c29ed51a94e532b83d9fc7b498a8fa2f9",
+            "source_layer_channels": 6
+          },
+          {
+            "stage": "input",
+            "row_stage": "pool1",
+            "channel_zero_based": null,
+            "spatial_shape": [
+              28,
+              28
+            ],
+            "source_row": 1,
+            "source_column": 0,
+            "crop_box": [
+              11,
+              243,
+              159,
+              391
+            ],
+            "crop_rgb_sha256": "a2d130ee4419beabeb9b254d019b01e30f7467a733e3921dbfae0873b7201dd7",
+            "source_layer_channels": 1
+          },
+          {
+            "stage": "pool1",
+            "row_stage": "pool1",
+            "channel_zero_based": 0,
+            "spatial_shape": [
+              12,
+              12
+            ],
+            "source_row": 1,
+            "source_column": 1,
+            "crop_box": [
+              197,
+              243,
+              345,
+              391
+            ],
+            "crop_rgb_sha256": "4817358c349df04e6113d036aca540e236a7669847da3f4dc15bda152785e14b",
+            "source_layer_channels": 6
+          },
+          {
+            "stage": "pool1",
+            "row_stage": "pool1",
+            "channel_zero_based": 1,
+            "spatial_shape": [
+              12,
+              12
+            ],
+            "source_row": 1,
+            "source_column": 2,
+            "crop_box": [
+              383,
+              243,
+              531,
+              391
+            ],
+            "crop_rgb_sha256": "c76afc8906f7c4edce72841ed6ee5b8bdbd408a360a1c3ad6cb1aaf98d1ae830",
+            "source_layer_channels": 6
+          },
+          {
+            "stage": "pool1",
+            "row_stage": "pool1",
+            "channel_zero_based": 2,
+            "spatial_shape": [
+              12,
+              12
+            ],
+            "source_row": 1,
+            "source_column": 3,
+            "crop_box": [
+              570,
+              243,
+              718,
+              391
+            ],
+            "crop_rgb_sha256": "560ecdc2c40bec2ebfa175aaba0c0793b0440909b77e1cf97b2e84bfb7e5ef9f",
+            "source_layer_channels": 6
+          },
+          {
+            "stage": "pool1",
+            "row_stage": "pool1",
+            "channel_zero_based": 3,
+            "spatial_shape": [
+              12,
+              12
+            ],
+            "source_row": 1,
+            "source_column": 4,
+            "crop_box": [
+              756,
+              243,
+              904,
+              391
+            ],
+            "crop_rgb_sha256": "91c3f72579fb0c26175845b8688a45de5fc14d22d291a8ae0fa25d3f26f59401",
+            "source_layer_channels": 6
+          },
+          {
+            "stage": "pool1",
+            "row_stage": "pool1",
+            "channel_zero_based": 4,
+            "spatial_shape": [
+              12,
+              12
+            ],
+            "source_row": 1,
+            "source_column": 5,
+            "crop_box": [
+              942,
+              243,
+              1090,
+              391
+            ],
+            "crop_rgb_sha256": "69b732f847f7f41de9501886e55988e57f22fe2e36ed926335221c66843fadf3",
+            "source_layer_channels": 6
+          },
+          {
+            "stage": "pool1",
+            "row_stage": "pool1",
+            "channel_zero_based": 5,
+            "spatial_shape": [
+              12,
+              12
+            ],
+            "source_row": 1,
+            "source_column": 6,
+            "crop_box": [
+              1128,
+              243,
+              1276,
+              391
+            ],
+            "crop_rgb_sha256": "6dfbafb44ec82b8536ece992c2db6e4dc69f042c5e1ea03608d704fde4ee9974",
+            "source_layer_channels": 6
+          },
+          {
+            "stage": "input",
+            "row_stage": "conv2_relu",
+            "channel_zero_based": null,
+            "spatial_shape": [
+              28,
+              28
+            ],
+            "source_row": 2,
+            "source_column": 0,
+            "crop_box": [
+              11,
+              422,
+              159,
+              570
+            ],
+            "crop_rgb_sha256": "a2d130ee4419beabeb9b254d019b01e30f7467a733e3921dbfae0873b7201dd7",
+            "source_layer_channels": 1
+          },
+          {
+            "stage": "conv2_relu",
+            "row_stage": "conv2_relu",
+            "channel_zero_based": 0,
+            "spatial_shape": [
+              8,
+              8
+            ],
+            "source_row": 2,
+            "source_column": 1,
+            "crop_box": [
+              197,
+              422,
+              345,
+              570
+            ],
+            "crop_rgb_sha256": "81375dda92358b50cac3909940e9f3a1fb413e17b1f9138b3731237dea461ae3",
+            "source_layer_channels": 16
+          },
+          {
+            "stage": "conv2_relu",
+            "row_stage": "conv2_relu",
+            "channel_zero_based": 1,
+            "spatial_shape": [
+              8,
+              8
+            ],
+            "source_row": 2,
+            "source_column": 2,
+            "crop_box": [
+              383,
+              422,
+              531,
+              570
+            ],
+            "crop_rgb_sha256": "f741ec0bd510c9ed7f8d821019a64ec316748fef5e07e47981e7a1e64b5983d5",
+            "source_layer_channels": 16
+          },
+          {
+            "stage": "conv2_relu",
+            "row_stage": "conv2_relu",
+            "channel_zero_based": 2,
+            "spatial_shape": [
+              8,
+              8
+            ],
+            "source_row": 2,
+            "source_column": 3,
+            "crop_box": [
+              570,
+              422,
+              718,
+              570
+            ],
+            "crop_rgb_sha256": "5296fdc36dc2c795163a5b5d7d860f503a1b72f2fd148a89b98f9b6d116d9f7c",
+            "source_layer_channels": 16
+          },
+          {
+            "stage": "conv2_relu",
+            "row_stage": "conv2_relu",
+            "channel_zero_based": 3,
+            "spatial_shape": [
+              8,
+              8
+            ],
+            "source_row": 2,
+            "source_column": 4,
+            "crop_box": [
+              756,
+              422,
+              904,
+              570
+            ],
+            "crop_rgb_sha256": "ba992abca1bc83fb6437fea0c96e0e03310e06b5c3a88d30bd1e70ddb740b1ed",
+            "source_layer_channels": 16
+          },
+          {
+            "stage": "conv2_relu",
+            "row_stage": "conv2_relu",
+            "channel_zero_based": 4,
+            "spatial_shape": [
+              8,
+              8
+            ],
+            "source_row": 2,
+            "source_column": 5,
+            "crop_box": [
+              942,
+              422,
+              1090,
+              570
+            ],
+            "crop_rgb_sha256": "3eba4fa365a706a5e43bb8fea5178f4f29b6ef8b0526dd664b765cdbbd2c7748",
+            "source_layer_channels": 16
+          },
+          {
+            "stage": "conv2_relu",
+            "row_stage": "conv2_relu",
+            "channel_zero_based": 5,
+            "spatial_shape": [
+              8,
+              8
+            ],
+            "source_row": 2,
+            "source_column": 6,
+            "crop_box": [
+              1128,
+              422,
+              1276,
+              570
+            ],
+            "crop_rgb_sha256": "8ba537a1e1aedad6f0077ca9877c59002da2ecaa9119f1e179a12fe6ed8e3d20",
+            "source_layer_channels": 16
+          },
+          {
+            "stage": "input",
+            "row_stage": "pool2",
+            "channel_zero_based": null,
+            "spatial_shape": [
+              28,
+              28
+            ],
+            "source_row": 3,
+            "source_column": 0,
+            "crop_box": [
+              11,
+              601,
+              159,
+              749
+            ],
+            "crop_rgb_sha256": "a2d130ee4419beabeb9b254d019b01e30f7467a733e3921dbfae0873b7201dd7",
+            "source_layer_channels": 1
+          },
+          {
+            "stage": "pool2",
+            "row_stage": "pool2",
+            "channel_zero_based": 0,
+            "spatial_shape": [
+              4,
+              4
+            ],
+            "source_row": 3,
+            "source_column": 1,
+            "crop_box": [
+              197,
+              601,
+              345,
+              749
+            ],
+            "crop_rgb_sha256": "91cb79bc35667817f0394e7a2dccc21c7399c40f1a39b5f092b006796188f261",
+            "source_layer_channels": 16
+          },
+          {
+            "stage": "pool2",
+            "row_stage": "pool2",
+            "channel_zero_based": 1,
+            "spatial_shape": [
+              4,
+              4
+            ],
+            "source_row": 3,
+            "source_column": 2,
+            "crop_box": [
+              383,
+              601,
+              531,
+              749
+            ],
+            "crop_rgb_sha256": "8625b4d2a68e4da75fd5cbda3078edd3dc5c525387341e9d2ac5ebb9b0a6db76",
+            "source_layer_channels": 16
+          },
+          {
+            "stage": "pool2",
+            "row_stage": "pool2",
+            "channel_zero_based": 2,
+            "spatial_shape": [
+              4,
+              4
+            ],
+            "source_row": 3,
+            "source_column": 3,
+            "crop_box": [
+              570,
+              601,
+              718,
+              749
+            ],
+            "crop_rgb_sha256": "730669641d13a95372c97d00babfb4e678b888baa704b5fd94af17719bd31ec3",
+            "source_layer_channels": 16
+          },
+          {
+            "stage": "pool2",
+            "row_stage": "pool2",
+            "channel_zero_based": 3,
+            "spatial_shape": [
+              4,
+              4
+            ],
+            "source_row": 3,
+            "source_column": 4,
+            "crop_box": [
+              756,
+              601,
+              904,
+              749
+            ],
+            "crop_rgb_sha256": "d0b1beae5b42d2ed12accc57946d47d056b3a641a9c50fa0491e02347866891d",
+            "source_layer_channels": 16
+          },
+          {
+            "stage": "pool2",
+            "row_stage": "pool2",
+            "channel_zero_based": 4,
+            "spatial_shape": [
+              4,
+              4
+            ],
+            "source_row": 3,
+            "source_column": 5,
+            "crop_box": [
+              942,
+              601,
+              1090,
+              749
+            ],
+            "crop_rgb_sha256": "40d9f8b10d4c97274efd62fc0f56c8675f84ed0845e14e2272a90aa9c3dedde0",
+            "source_layer_channels": 16
+          },
+          {
+            "stage": "pool2",
+            "row_stage": "pool2",
+            "channel_zero_based": 5,
+            "spatial_shape": [
+              4,
+              4
+            ],
+            "source_row": 3,
+            "source_column": 6,
+            "crop_box": [
+              1128,
+              601,
+              1276,
+              749
+            ],
+            "crop_rgb_sha256": "34aa6463dd79f6cd2477ffdc97f27db7eb9cdad1fc354b09f6d04a15ba9504c5",
+            "source_layer_channels": 16
+          }
+        ]
+      },
+      "appendix_filters": {
+        "files": [
+          "fashion_mnist_full_filters.pdf",
+          "fashion_mnist_full_filters.png"
+        ],
+        "figure_width_inches": 5.5,
+        "figure_height_inches": 2.2,
+        "label_size_points": 8,
+        "title_size_points": 9,
+        "source_plot": "fashion_mnist_filters.png",
+        "source_plot_sha256": "03372635d02dcff303f7dae5f223687dd51cef9ad4a4ca42f9546fa03ace93ab",
+        "layout": "Six initial filters above the same six channels at the validation-selected checkpoint.",
+        "crop_boundary_detection": "Colored plot regions are identified by RGB channel range above 10 and row occupancy above one third of the source width. Any final border row contaminated by overprinted dark source-title text is excluded; the check permits at most three border rows, not interior cropping. Cropped RGB pixels and all 5-by-5 cell values are unchanged.",
+        "scaling": "The saved plot uses coolwarm with one symmetric limit equal to the maximum absolute weight across all initial and trained first-layer filters for this dataset. RGB crops preserve that scale.",
+        "panels": [
+          {
+            "state": "initial",
+            "channel_zero_based": 0,
+            "spatial_shape": [
+              5,
+              5
+            ],
+            "input_channel_zero_based": 0,
+            "source_row": 0,
+            "source_column": 0,
+            "crop_box": [
+              11,
+              68,
+              176,
+              231
+            ],
+            "crop_rgb_sha256": "1e9c1bac8a6fbc36ec88b223755d662db791bda8d4b5bb90819d5f1b0fab2ee6"
+          },
+          {
+            "state": "initial",
+            "channel_zero_based": 1,
+            "spatial_shape": [
+              5,
+              5
+            ],
+            "input_channel_zero_based": 0,
+            "source_row": 0,
+            "source_column": 1,
+            "crop_box": [
+              192,
+              68,
+              357,
+              231
+            ],
+            "crop_rgb_sha256": "a72f489bc7f64f788e9761a37de3afbce2ef16ee9a0ce3609a2f92bfaddfdaf7"
+          },
+          {
+            "state": "initial",
+            "channel_zero_based": 2,
+            "spatial_shape": [
+              5,
+              5
+            ],
+            "input_channel_zero_based": 0,
+            "source_row": 0,
+            "source_column": 2,
+            "crop_box": [
+              372,
+              68,
+              537,
+              231
+            ],
+            "crop_rgb_sha256": "294b77d8f6bf87337d5c7e2009c8e75a19c42209a5c2d824651568c3719c30e2"
+          },
+          {
+            "state": "initial",
+            "channel_zero_based": 3,
+            "spatial_shape": [
+              5,
+              5
+            ],
+            "input_channel_zero_based": 0,
+            "source_row": 0,
+            "source_column": 3,
+            "crop_box": [
+              553,
+              68,
+              718,
+              231
+            ],
+            "crop_rgb_sha256": "6eca50fc0dae562eb66ef41d957ea95e8f836caa1ca230a613bc89d9c4822b30"
+          },
+          {
+            "state": "initial",
+            "channel_zero_based": 4,
+            "spatial_shape": [
+              5,
+              5
+            ],
+            "input_channel_zero_based": 0,
+            "source_row": 0,
+            "source_column": 4,
+            "crop_box": [
+              733,
+              68,
+              898,
+              231
+            ],
+            "crop_rgb_sha256": "284db485be47e364e6de5aa43a9fccb343d46967197e7f2c9f47189869214752"
+          },
+          {
+            "state": "initial",
+            "channel_zero_based": 5,
+            "spatial_shape": [
+              5,
+              5
+            ],
+            "input_channel_zero_based": 0,
+            "source_row": 0,
+            "source_column": 5,
+            "crop_box": [
+              914,
+              68,
+              1079,
+              231
+            ],
+            "crop_rgb_sha256": "4a1006f6a4505abb58813e8084bc0d5f0dbd0e7a40f24970fa153e5743c7b832"
+          },
+          {
+            "state": "trained",
+            "channel_zero_based": 0,
+            "spatial_shape": [
+              5,
+              5
+            ],
+            "input_channel_zero_based": 0,
+            "source_row": 1,
+            "source_column": 0,
+            "crop_box": [
+              11,
+              254,
+              176,
+              418
+            ],
+            "crop_rgb_sha256": "d09c32da2fded8d1f59df37b8dc86a16e199e014861bb8b1350958f54176794e"
+          },
+          {
+            "state": "trained",
+            "channel_zero_based": 1,
+            "spatial_shape": [
+              5,
+              5
+            ],
+            "input_channel_zero_based": 0,
+            "source_row": 1,
+            "source_column": 1,
+            "crop_box": [
+              192,
+              254,
+              357,
+              418
+            ],
+            "crop_rgb_sha256": "71c9867950c88be0764c7e2d605da25ba9d1a466ee5334b811565c475033011d"
+          },
+          {
+            "state": "trained",
+            "channel_zero_based": 2,
+            "spatial_shape": [
+              5,
+              5
+            ],
+            "input_channel_zero_based": 0,
+            "source_row": 1,
+            "source_column": 2,
+            "crop_box": [
+              372,
+              254,
+              537,
+              418
+            ],
+            "crop_rgb_sha256": "f45130281b4da99d7729a6e9c30a32f424feb0af0c5ac23d9f33338897672a91"
+          },
+          {
+            "state": "trained",
+            "channel_zero_based": 3,
+            "spatial_shape": [
+              5,
+              5
+            ],
+            "input_channel_zero_based": 0,
+            "source_row": 1,
+            "source_column": 3,
+            "crop_box": [
+              553,
+              254,
+              718,
+              418
+            ],
+            "crop_rgb_sha256": "7dc71b0242c7484085e40e5a72dded5bca4964c5524a7215523b79496d553fe6"
+          },
+          {
+            "state": "trained",
+            "channel_zero_based": 4,
+            "spatial_shape": [
+              5,
+              5
+            ],
+            "input_channel_zero_based": 0,
+            "source_row": 1,
+            "source_column": 4,
+            "crop_box": [
+              733,
+              254,
+              898,
+              418
+            ],
+            "crop_rgb_sha256": "2d70a7b4c95f3d017a92ee02b66ff13fe3d5149541db08bad2cf54212bc8d41b"
+          },
+          {
+            "state": "trained",
+            "channel_zero_based": 5,
+            "spatial_shape": [
+              5,
+              5
+            ],
+            "input_channel_zero_based": 0,
+            "source_row": 1,
+            "source_column": 5,
+            "crop_box": [
+              914,
+              254,
+              1079,
+              418
+            ],
+            "crop_rgb_sha256": "721d4d52e4137480cc4734fb19ecd5b98c5de703acaa9608514a69f445b6d427"
+          }
+        ]
+      }
+    }
+  ]
+}
