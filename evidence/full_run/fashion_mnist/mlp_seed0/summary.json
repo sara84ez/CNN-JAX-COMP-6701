@@ -1,0 +1,12 @@
+{
+  "dataset": "fashion_mnist",
+  "model": "mlp",
+  "seed": 0,
+  "parameters": 44530,
+  "best_epoch": 14,
+  "best_val_loss": 0.32342797446250915,
+  "test_loss": 0.35075810804367064,
+  "test_accuracy": 0.8748,
+  "test_n": 10000,
+  "training_seconds_including_jit_and_validation": 9.961327789000052
+}

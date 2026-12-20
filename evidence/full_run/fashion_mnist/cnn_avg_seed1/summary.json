@@ -1,0 +1,12 @@
+{
+  "dataset": "fashion_mnist",
+  "model": "cnn_avg",
+  "seed": 1,
+  "parameters": 44426,
+  "best_epoch": 15,
+  "best_val_loss": 0.2752362323880196,
+  "test_loss": 0.289605006980896,
+  "test_accuracy": 0.8973,
+  "test_n": 10000,
+  "training_seconds_including_jit_and_validation": 57.20141244699994
+}
