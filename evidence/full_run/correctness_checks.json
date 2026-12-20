@@ -1,0 +1,11 @@
+{
+  "passed": [
+    "Convolution matches independent NumPy reference",
+    "Max/average pooling and subsampling match hand calculations",
+    "Stable cross-entropy and padding mask",
+    "Convolution gradient matches finite differences",
+    "Adam first update matches the bias-corrected formula",
+    "Shared convolution is translation-equivariant away from boundaries",
+    "All model shapes/gradients are valid; parameter budgets are matched"
+  ]
+}

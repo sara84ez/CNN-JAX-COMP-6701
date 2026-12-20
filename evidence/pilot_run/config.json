@@ -1,0 +1,33 @@
+{
+  "train_n": 2000,
+  "val_n": 500,
+  "test_n": 500,
+  "epochs": 3,
+  "seeds": [
+    0
+  ],
+  "robustness_n": 500,
+  "train_probe_n": 1000,
+  "mode": "quick",
+  "batch_size": 128,
+  "learning_rate": 0.001,
+  "split_seed": 2026,
+  "eval_seed": 3107,
+  "models": [
+    "mlp",
+    "cnn_max",
+    "cnn_avg",
+    "cnn_subsample",
+    "cnn_max_gap",
+    "cnn_no_pool_gap"
+  ],
+  "datasets": [
+    "mnist",
+    "fashion_mnist"
+  ],
+  "noise_sigmas": [
+    0.05,
+    0.1,
+    0.2
+  ]
+}

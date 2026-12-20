@@ -1,0 +1,12 @@
+{
+  "dataset": "mnist",
+  "model": "cnn_max_gap",
+  "seed": 2,
+  "parameters": 15626,
+  "best_epoch": 15,
+  "best_val_loss": 0.11046201875209809,
+  "test_loss": 0.1044317939132452,
+  "test_accuracy": 0.9667,
+  "test_n": 10000,
+  "training_seconds_including_jit_and_validation": 72.58464668599981
+}

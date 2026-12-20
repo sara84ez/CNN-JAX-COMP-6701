@@ -1,0 +1,12 @@
+{
+  "dataset": "mnist",
+  "model": "cnn_avg",
+  "seed": 2,
+  "parameters": 44426,
+  "best_epoch": 15,
+  "best_val_loss": 0.04127740443050861,
+  "test_loss": 0.03603283158391714,
+  "test_accuracy": 0.989,
+  "test_n": 10000,
+  "training_seconds_including_jit_and_validation": 57.51126371200007
+}

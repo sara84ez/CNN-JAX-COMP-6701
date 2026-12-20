@@ -1,0 +1,41 @@
+[2026-12-19T07:25:23.693098+00:00] Run=full_37ddbf694e_20261219T064553867690Z; config=37ddbf694e; source_sha256=03ad4e2e77529b7f967a28aeb6879d5373f080786a961ad059231d45d57ccb2e
+[2026-12-19T07:25:23.693163+00:00] Backend=cpu; versions={'numpy': '2.5.5', 'jax': '0.11.1', 'jaxlib': '0.11.1'}; fixed confirmation protocol; no training
+[2026-12-19T07:25:23.812679+00:00] mnist: confirmation_n=9500; excluded_pilot_n=500; overlap_n=0; indices_sha256=52ceb16dc0b3147fdd69e45c88b172e5f5f5fcd373d959828f7298a5e80b5339
+[2026-12-19T07:25:24.110459+00:00] mnist/mlp/seed0: n=9500 accuracy=0.97294737 loss=0.08471917 best_epoch=13 checkpoint_sha256=0bf23d0a25c6ae76fdd4e7c24bdad65e918388ab90fd2f992a24943e14a9111a
+[2026-12-19T07:25:24.199501+00:00] mnist/mlp/seed1: n=9500 accuracy=0.97400000 loss=0.08725577 best_epoch=12 checkpoint_sha256=181d14014c606fe50fb10870e2883c89a324178c62b9012a78af8edd14b3b2fd
+[2026-12-19T07:25:24.270385+00:00] mnist/mlp/seed2: n=9500 accuracy=0.97252632 loss=0.09309784 best_epoch=15 checkpoint_sha256=9f619ae314d80daf14ee4d0bbeb9cc8d9c5d17b5716f9fff076dc3b680a544e6
+[2026-12-19T07:25:24.890139+00:00] mnist/cnn_max/seed0: n=9500 accuracy=0.98926316 loss=0.03319323 best_epoch=8 checkpoint_sha256=ebc6c34a3b0753f0988f12355eba72a33f5fe420e8a8954bf72ca3b54b0d694a
+[2026-12-19T07:25:25.199975+00:00] mnist/cnn_max/seed1: n=9500 accuracy=0.98842105 loss=0.03878619 best_epoch=12 checkpoint_sha256=a35d35ca7577000d7e8f35c9debad0243a52d27ee8bbed8aa17697f3c377dce1
+[2026-12-19T07:25:25.526949+00:00] mnist/cnn_max/seed2: n=9500 accuracy=0.98663158 loss=0.04284204 best_epoch=5 checkpoint_sha256=522fa22b8aef090f3b424cf4cd51bc8d0c504aeec7a96799edfad43a23e307fa
+[2026-12-19T07:25:26.065667+00:00] mnist/cnn_avg/seed0: n=9500 accuracy=0.98894737 loss=0.03685661 best_epoch=14 checkpoint_sha256=a8d4fd5f8ecd10fa54c36c13236eecc8d01be5cb8b810593c07a9aa04bf26dac
+[2026-12-19T07:25:26.419430+00:00] mnist/cnn_avg/seed1: n=9500 accuracy=0.98778947 loss=0.04036577 best_epoch=13 checkpoint_sha256=3043997c6b2a736be35203565bff09e993f70eef7ca4c2bf629c9f81b1ba8002
+[2026-12-19T07:25:26.725686+00:00] mnist/cnn_avg/seed2: n=9500 accuracy=0.98905263 loss=0.03635587 best_epoch=15 checkpoint_sha256=fe8ae47f50e4d21a20efdc8796dd844ae4556bc07371181af45a71893d06254e
+[2026-12-19T07:25:27.086477+00:00] mnist/cnn_subsample/seed0: n=9500 accuracy=0.98221053 loss=0.05772871 best_epoch=8 checkpoint_sha256=da9539252f44f11591ef22b57f67c7786e5d8237d7c0f2ce0c9c136d571a2a05
+[2026-12-19T07:25:27.318016+00:00] mnist/cnn_subsample/seed1: n=9500 accuracy=0.98178947 loss=0.06585993 best_epoch=10 checkpoint_sha256=ceb8dcae252f54bfa9a05eb6f7f436547e157010e4b72ee7623e8f678412808a
+[2026-12-19T07:25:27.616309+00:00] mnist/cnn_subsample/seed2: n=9500 accuracy=0.98431579 loss=0.05126318 best_epoch=12 checkpoint_sha256=7d50a79f1f147b2a1c7a6aacacc8b1a5e450ae0bdeb66b89233a120737f20ca5
+[2026-12-19T07:25:28.395525+00:00] mnist/cnn_max_gap/seed0: n=9500 accuracy=0.97242105 loss=0.09432993 best_epoch=15 checkpoint_sha256=76b735091549fbfdd727cc610cca58c0a227e6cceb9ba60a9e79d84354cca3df
+[2026-12-19T07:25:28.958464+00:00] mnist/cnn_max_gap/seed1: n=9500 accuracy=0.96863158 loss=0.10248292 best_epoch=15 checkpoint_sha256=77f0d9fd86fc4e687fac23bbfb232f40e91dd1308af13b402f8ed80ebb23e8b4
+[2026-12-19T07:25:29.382205+00:00] mnist/cnn_max_gap/seed2: n=9500 accuracy=0.96642105 loss=0.10492266 best_epoch=15 checkpoint_sha256=2c699a342d4c738d97200aa853c15aca1df8210e15e8ab6bb812743d0004cd3e
+[2026-12-19T07:25:29.868459+00:00] mnist/cnn_no_pool_gap/seed0: n=9500 accuracy=0.95642105 loss=0.13470601 best_epoch=14 checkpoint_sha256=b88a6881d8f4a4e1cd487a491265800dd57b041c42e6050997ede6e01784fe76
+[2026-12-19T07:25:30.215773+00:00] mnist/cnn_no_pool_gap/seed1: n=9500 accuracy=0.95347368 loss=0.15497911 best_epoch=14 checkpoint_sha256=724039d04c4cfc7cf5a53cad011d08cd84d2f94b59817b00560853c9fb8b2ea8
+[2026-12-19T07:25:30.520491+00:00] mnist/cnn_no_pool_gap/seed2: n=9500 accuracy=0.94978947 loss=0.17159112 best_epoch=15 checkpoint_sha256=c1368cf2b8ec10439f6e1c87fabfb02d1a028ff811dd2b2d1c4157982cd4f57c
+[2026-12-19T07:25:30.646412+00:00] fashion_mnist: confirmation_n=9500; excluded_pilot_n=500; overlap_n=0; indices_sha256=96f4c721b14c2697ab694c64c9bacca8c59dce710dc7b6a69a1dd174424d9d78
+[2026-12-19T07:25:30.720420+00:00] fashion_mnist/mlp/seed0: n=9500 accuracy=0.87526316 loss=0.35017176 best_epoch=14 checkpoint_sha256=0cf40e4b2cf55631931349876a83993b112088d63cff94a9d46777bdb1254ae5
+[2026-12-19T07:25:30.797390+00:00] fashion_mnist/mlp/seed1: n=9500 accuracy=0.87000000 loss=0.35987516 best_epoch=14 checkpoint_sha256=c3e723775d33c8378eda3b8d787330fe6b04a312fd581bcbfbe0dd8be0daf4f1
+[2026-12-19T07:25:30.874400+00:00] fashion_mnist/mlp/seed2: n=9500 accuracy=0.87800000 loss=0.34839552 best_epoch=15 checkpoint_sha256=b34ddd0342f46568de8b23b2da185369502e51b9cffbdebd70b9bc69ae15dee4
+[2026-12-19T07:25:31.411079+00:00] fashion_mnist/cnn_max/seed0: n=9500 accuracy=0.89494737 loss=0.30644179 best_epoch=14 checkpoint_sha256=93658725933b86ea5216cb06db3a6e9569ce61ef347b1d4b8253d6e87880b884
+[2026-12-19T07:25:32.054069+00:00] fashion_mnist/cnn_max/seed1: n=9500 accuracy=0.89021053 loss=0.30720544 best_epoch=13 checkpoint_sha256=c0a09df7db3bfad82c31695ff452816dbf8f73da11a48c81fcedb1d27b0037ea
+[2026-12-19T07:25:32.642807+00:00] fashion_mnist/cnn_max/seed2: n=9500 accuracy=0.88926316 loss=0.29945870 best_epoch=14 checkpoint_sha256=d8725a3e8a14944fd72346216701a06f7e3254d45d9796eb964598a53a27cb3d
+[2026-12-19T07:25:33.238732+00:00] fashion_mnist/cnn_avg/seed0: n=9500 accuracy=0.89526316 loss=0.30153883 best_epoch=14 checkpoint_sha256=50ecdc970133a4ea57bf63cc04db6525cd94b6ee56687704b97c73bbff1a064b
+[2026-12-19T07:25:33.562713+00:00] fashion_mnist/cnn_avg/seed1: n=9500 accuracy=0.89736842 loss=0.28928295 best_epoch=15 checkpoint_sha256=cd1fdaac5a780fb86cb91876410d0deb8a8f92392acfc9778fa3edd0c072953a
+[2026-12-19T07:25:33.856420+00:00] fashion_mnist/cnn_avg/seed2: n=9500 accuracy=0.89505263 loss=0.29474104 best_epoch=15 checkpoint_sha256=0cbfd50655913d42e38b59235fc0bc92add91d9997c8f226c662c3ed48ada6ea
+[2026-12-19T07:25:34.107802+00:00] fashion_mnist/cnn_subsample/seed0: n=9500 accuracy=0.87536842 loss=0.36525920 best_epoch=11 checkpoint_sha256=8530436fc9e33d260501dea7a1dec84a51fa055bd1feb41cd22a5c4db369bffb
+[2026-12-19T07:25:34.332154+00:00] fashion_mnist/cnn_subsample/seed1: n=9500 accuracy=0.88010526 loss=0.34081027 best_epoch=9 checkpoint_sha256=bc0ce075e5bd7b1dbf1b6228a6251a0fba55ea8003ee91e42ece45b34f00763e
+[2026-12-19T07:25:34.551385+00:00] fashion_mnist/cnn_subsample/seed2: n=9500 accuracy=0.87536842 loss=0.35534750 best_epoch=13 checkpoint_sha256=2d5778021ab7540750e50b2753d8c06d2f0e2ce9d43ccac8de54b819666f6bd1
+[2026-12-19T07:25:34.850479+00:00] fashion_mnist/cnn_max_gap/seed0: n=9500 accuracy=0.83905263 loss=0.43999923 best_epoch=15 checkpoint_sha256=66dc1d11ae273f62bacb826cc39c1a3d8d6f4e03af7cbf616fcadd0a24244d89
+[2026-12-19T07:25:35.109918+00:00] fashion_mnist/cnn_max_gap/seed1: n=9500 accuracy=0.84736842 loss=0.42596284 best_epoch=15 checkpoint_sha256=0573ef30b367120434ba4b5066d8668082cae4ea073197b569f282824faf0d63
+[2026-12-19T07:25:35.378106+00:00] fashion_mnist/cnn_max_gap/seed2: n=9500 accuracy=0.83694737 loss=0.43719056 best_epoch=15 checkpoint_sha256=624ff64be35464c07c8ef52f50449db675d32711d7cc6cf47b44d5f3ddbc7f39
+[2026-12-19T07:25:35.694534+00:00] fashion_mnist/cnn_no_pool_gap/seed0: n=9500 accuracy=0.81200000 loss=0.51248846 best_epoch=15 checkpoint_sha256=a176a1328938359f4e20866e9387aae0dc493cab2544ba5d62f4d486e3cf5c15
+[2026-12-19T07:25:36.063383+00:00] fashion_mnist/cnn_no_pool_gap/seed1: n=9500 accuracy=0.81442105 loss=0.51343329 best_epoch=14 checkpoint_sha256=dbcef3b0c0139bb743c7839a307b728a7d78612adcfceabf544dcd4abf0c1586
+[2026-12-19T07:25:36.393024+00:00] fashion_mnist/cnn_no_pool_gap/seed2: n=9500 accuracy=0.82010526 loss=0.49339162 best_epoch=14 checkpoint_sha256=b82609ece4d4fccec868d861f940343ae8bd6664ae8bbb2cff55a279b7d3bb55
+[2026-12-19T07:25:36.414596+00:00] Completed 36 checkpoint evaluations, 12 model summaries, 24 paired-seed differences and 8 paired summaries.

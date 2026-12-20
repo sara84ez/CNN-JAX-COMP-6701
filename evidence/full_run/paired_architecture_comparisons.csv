@@ -1,0 +1,9 @@
+dataset,first_model,second_model,accuracy_difference_pp_mean,accuracy_difference_pp_std,seeds
+mnist,cnn_max,mlp,1.5166666666666664,0.10969655114602744,3
+mnist,cnn_max,cnn_avg,-0.046666666666665226,0.15044378795195656,3
+mnist,cnn_max,cnn_subsample,0.5133333333333323,0.2715388247255494,3
+mnist,cnn_max_gap,cnn_no_pool_gap,1.5666666666666718,0.12858201014656892,3
+fashion_mnist,cnn_max,mlp,1.7033333333333307,0.447362641861533,3
+fashion_mnist,cnn_max,cnn_avg,-0.44999999999999857,0.38000000000000284,3
+fashion_mnist,cnn_max,cnn_subsample,1.4166666666666696,0.4908496035786675,3
+fashion_mnist,cnn_max_gap,cnn_no_pool_gap,2.6000000000000023,0.7430343195303987,3

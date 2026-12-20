@@ -1,0 +1,12 @@
+{
+  "dataset": "mnist",
+  "model": "mlp",
+  "seed": 2,
+  "parameters": 44530,
+  "best_epoch": 15,
+  "best_val_loss": 0.09485227002948522,
+  "test_loss": 0.09248058428158984,
+  "test_accuracy": 0.9725,
+  "test_n": 10000,
+  "training_seconds_including_jit_and_validation": 9.110917279999967
+}
